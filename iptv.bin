@@ -1,15 +1,33 @@
 #EXTM3U
 #EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.71.1:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.71.1:808/hls/54/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV1
 http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV1
-http://218.13.170.98:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV1
+http://118.122.144.115:8888/newlive/live/hls/1/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV1
+http://221.221.137.78:8000/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV1
+http://110.72.74.107:808/hls/54/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV1
+http://110.72.74.107:808/hls/54/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV1
+http://110.72.67.180:808/hls/54/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV1
+http://110.72.67.180:808/hls/54/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV1
+http://123.123.204.71:9998/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV1
 http://123.123.205.109:9998/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -18,19 +36,13 @@ http://123.123.205.109:9998/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV1
-http://42.227.91.32:9003/hls/1/index.m3u8
+http://112.46.85.60:8009/hls/501/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.76.190:808/hls/54/index.m3u8
+http://110.72.71.182:808/hls/54/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.76.190:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.71.111:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.71.111:808/hls/54/index.m3u8
+http://110.72.71.182:808/hls/54/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV1
 http://110.72.76.157:808/hls/54/index.m3u8
@@ -39,46 +51,34 @@ http://110.72.76.157:808/hls/54/index.m3u8
 http://110.72.76.157:808/hls/54/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV1
-http://175.8.214.163:9002/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/54/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.75.114:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.75.114:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.81.210:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.81.210:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.81.132:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.81.132:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.75.159:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.75.159:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.79.100:808/hls/54/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV1
-http://110.72.79.100:808/hls/54/index.m3u8
+http://110.72.71.111:808/hls/54/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV2
-http://110.72.71.1:808/hls/97/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV2
 http://221.7.175.154:8445/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV2
-http://218.13.170.98:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV2
+http://118.122.144.115:8888/newlive/live/hls/2/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV2
+http://221.221.137.78:8000/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV2
+http://110.72.74.107:808/hls/97/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV2
+http://110.72.67.180:808/hls/97/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV2
+http://123.123.204.71:9998/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV2
 http://123.123.205.109:9998/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -87,40 +87,37 @@ http://123.123.205.109:9998/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV2
-http://110.72.76.190:808/hls/97/index.m3u8
+http://112.46.85.60:8009/hls/502/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV2
-http://110.72.71.111:808/hls/97/index.m3u8
+http://110.72.71.182:808/hls/97/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV2
 http://110.72.76.157:808/hls/97/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV2
-http://175.8.214.163:9002/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",CCTV2
-http://110.72.75.114:808/hls/97/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV2
-http://110.72.81.210:808/hls/97/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV2
-http://110.72.81.132:808/hls/97/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV2
-http://110.72.75.159:808/hls/97/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV2
-http://110.72.79.100:808/hls/97/index.m3u8
+http://110.72.71.111:808/hls/97/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV3
-http://110.72.71.1:808/hls/37/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV3
 http://221.7.175.154:8445/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV3
-http://218.13.170.98:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV3
+http://118.122.144.115:8888/newlive/live/hls/3/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV3
+http://110.72.74.107:808/hls/37/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV3
+http://110.72.67.180:808/hls/37/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV3
+http://123.123.204.71:9998/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV3
 http://123.123.205.109:9998/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -129,43 +126,40 @@ http://123.123.205.109:9998/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV3
-http://42.227.91.32:9003/hls/3/index.m3u8
+http://112.46.85.60:8009/hls/3/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV3
-http://110.72.76.190:808/hls/37/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV3
-http://110.72.71.111:808/hls/37/index.m3u8
+http://110.72.71.182:808/hls/37/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV3
 http://110.72.76.157:808/hls/37/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV3
-http://175.8.214.163:9002/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",CCTV3
-http://110.72.75.114:808/hls/37/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV3
-http://110.72.81.210:808/hls/37/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV3
-http://110.72.81.132:808/hls/37/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV3
-http://110.72.75.159:808/hls/37/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV3
-http://110.72.79.100:808/hls/37/index.m3u8
+http://110.72.71.111:808/hls/37/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV4
-http://110.72.71.1:808/hls/113/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV4
 http://221.7.175.154:8445/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV4
-http://218.13.170.98:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV4
+http://118.122.144.115:8888/newlive/live/hls/4/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV4
+http://221.221.137.78:8000/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV4
+http://110.72.74.107:808/hls/113/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV4
+http://110.72.67.180:808/hls/113/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV4
+http://123.123.204.71:9998/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV4
 http://123.123.205.109:9998/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -174,43 +168,46 @@ http://123.123.205.109:9998/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV4
-http://110.72.76.190:808/hls/113/index.m3u8
+http://112.46.85.60:8009/hls/4/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV4
-http://110.72.71.111:808/hls/113/index.m3u8
+http://110.72.71.182:808/hls/113/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV4
 http://110.72.76.157:808/hls/113/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV4
-http://175.8.214.163:9002/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",CCTV4
-http://110.72.75.114:808/hls/113/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV4
-http://110.72.81.210:808/hls/113/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV4
-http://110.72.81.132:808/hls/113/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV4
-http://110.72.75.159:808/hls/113/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV4
-http://110.72.79.100:808/hls/113/index.m3u8
+http://110.72.71.111:808/hls/113/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.71.1:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.71.1:808/hls/38/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV5
 http://221.7.175.154:8445/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV5
-http://218.13.170.98:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV5
+http://118.122.144.115:8888/newlive/live/hls/5/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV5
+http://221.221.137.78:8000/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV5
+http://110.72.74.107:808/hls/38/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV5
+http://110.72.74.107:808/hls/38/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV5
+http://110.72.67.180:808/hls/38/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV5
+http://110.72.67.180:808/hls/38/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV5
+http://123.123.204.71:9998/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV5
 http://123.123.205.109:9998/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -219,19 +216,13 @@ http://123.123.205.109:9998/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV5
-http://42.227.91.32:9003/hls/5/index.m3u8
+http://112.46.85.60:8009/hls/503/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.76.190:808/hls/38/index.m3u8
+http://110.72.71.182:808/hls/38/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.76.190:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.71.111:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.71.111:808/hls/38/index.m3u8
+http://110.72.71.182:808/hls/38/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV5
 http://110.72.76.157:808/hls/38/index.m3u8
@@ -240,79 +231,67 @@ http://110.72.76.157:808/hls/38/index.m3u8
 http://110.72.76.157:808/hls/38/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV5
-http://175.8.214.163:9002/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/38/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.75.114:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.75.114:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.81.210:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.81.210:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.81.132:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.81.132:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.75.159:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.75.159:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.79.100:808/hls/38/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5
-http://110.72.79.100:808/hls/38/index.m3u8
+http://110.72.71.111:808/hls/38/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV5+
-http://110.72.71.1:808/hls/14/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV5+
 http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV5+
-http://110.72.76.190:808/hls/14/index.m3u8
+http://118.122.144.115:8888/newlive/live/hls/6/live.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV5+
-http://110.72.71.111:808/hls/14/index.m3u8
+http://221.221.137.78:8000/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV5+
+http://110.72.74.107:808/hls/14/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV5+
+http://110.72.67.180:808/hls/14/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV5+
+http://110.72.71.182:808/hls/14/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV5+
 http://110.72.76.157:808/hls/14/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV5+
-http://110.72.75.114:808/hls/14/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5+
-http://110.72.81.210:808/hls/14/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5+
-http://110.72.81.132:808/hls/14/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5+
-http://110.72.75.159:808/hls/14/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV5+
-http://110.72.79.100:808/hls/14/index.m3u8
+http://110.72.71.111:808/hls/14/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.71.1:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.71.1:808/hls/39/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV6
 http://221.7.175.154:8445/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV6
-http://218.13.170.98:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV6
+http://118.122.144.115:8888/newlive/live/hls/7/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV6
+http://221.221.137.78:8000/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV6
+http://110.72.74.107:808/hls/39/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV6
+http://110.72.74.107:808/hls/39/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV6
+http://110.72.67.180:808/hls/39/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV6
+http://110.72.67.180:808/hls/39/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV6
+http://123.123.204.71:9998/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV6
 http://123.123.205.109:9998/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -321,19 +300,13 @@ http://123.123.205.109:9998/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV6
-http://42.227.91.32:9003/hls/6/index.m3u8
+http://112.46.85.60:8009/hls/6/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.76.190:808/hls/39/index.m3u8
+http://110.72.71.182:808/hls/39/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.76.190:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.71.111:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.71.111:808/hls/39/index.m3u8
+http://110.72.71.182:808/hls/39/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV6
 http://110.72.76.157:808/hls/39/index.m3u8
@@ -342,52 +315,46 @@ http://110.72.76.157:808/hls/39/index.m3u8
 http://110.72.76.157:808/hls/39/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV6
-http://175.8.214.163:9002/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/39/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.75.114:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.75.114:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.81.210:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.81.210:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.81.132:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.81.132:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.75.159:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.75.159:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.79.100:808/hls/39/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV6
-http://110.72.79.100:808/hls/39/index.m3u8
+http://110.72.71.111:808/hls/39/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.71.1:808/hls/98/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.71.1:808/hls/5/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.71.1:808/hls/98/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV7
 http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV7
-http://218.13.170.98:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV7
+http://118.122.144.115:8888/newlive/live/hls/8/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV7
+http://221.221.137.78:8000/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV7
+http://110.72.74.107:808/hls/98/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV7
+http://110.72.74.107:808/hls/5/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV7
+http://110.72.74.107:808/hls/98/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV7
+http://110.72.67.180:808/hls/98/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV7
+http://110.72.67.180:808/hls/5/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV7
+http://110.72.67.180:808/hls/98/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV7
+http://123.123.204.71:9998/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV7
 http://123.123.205.109:9998/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -396,25 +363,16 @@ http://123.123.205.109:9998/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV7
-http://42.227.91.32:9003/hls/7/index.m3u8
+http://112.46.85.60:8009/hls/504/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.76.190:808/hls/98/index.m3u8
+http://110.72.71.182:808/hls/98/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.76.190:808/hls/5/index.m3u8
+http://110.72.71.182:808/hls/5/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.76.190:808/hls/98/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.71.111:808/hls/98/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.71.111:808/hls/5/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.71.111:808/hls/98/index.m3u8
+http://110.72.71.182:808/hls/98/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV7
 http://110.72.76.157:808/hls/98/index.m3u8
@@ -426,64 +384,40 @@ http://110.72.76.157:808/hls/5/index.m3u8
 http://110.72.76.157:808/hls/98/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV7
-http://175.8.214.163:9002/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/98/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.75.114:808/hls/98/index.m3u8
+http://110.72.71.111:808/hls/5/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.75.114:808/hls/5/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.75.114:808/hls/98/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.81.210:808/hls/98/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.81.210:808/hls/5/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.81.210:808/hls/98/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.81.132:808/hls/98/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.81.132:808/hls/5/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.81.132:808/hls/98/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.75.159:808/hls/98/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.75.159:808/hls/5/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.75.159:808/hls/98/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.79.100:808/hls/98/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.79.100:808/hls/5/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV7
-http://110.72.79.100:808/hls/98/index.m3u8
+http://110.72.71.111:808/hls/98/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.71.1:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.71.1:808/hls/40/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV8
 http://221.7.175.154:8445/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV8
-http://218.13.170.98:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV8
+http://118.122.144.115:8888/newlive/live/hls/9/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV8
+http://110.72.74.107:808/hls/40/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV8
+http://110.72.74.107:808/hls/40/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV8
+http://110.72.67.180:808/hls/40/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV8
+http://110.72.67.180:808/hls/40/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV8
+http://123.123.204.71:9998/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV8
 http://123.123.205.109:9998/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -492,19 +426,13 @@ http://123.123.205.109:9998/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV8
-http://42.227.91.32:9003/hls/8/index.m3u8
+http://112.46.85.60:8009/hls/8/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.76.190:808/hls/40/index.m3u8
+http://110.72.71.182:808/hls/40/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.76.190:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.71.111:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.71.111:808/hls/40/index.m3u8
+http://110.72.71.182:808/hls/40/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV8
 http://110.72.76.157:808/hls/40/index.m3u8
@@ -513,49 +441,40 @@ http://110.72.76.157:808/hls/40/index.m3u8
 http://110.72.76.157:808/hls/40/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV8
-http://175.8.214.163:9002/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/40/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.75.114:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.75.114:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.81.210:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.81.210:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.81.132:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.81.132:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.75.159:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.75.159:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.79.100:808/hls/40/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV8
-http://110.72.79.100:808/hls/40/index.m3u8
+http://110.72.71.111:808/hls/40/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.71.1:808/hls/119/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.71.1:808/hls/119/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV9
 http://221.7.175.154:8445/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV9
-http://218.13.170.98:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV9
+http://118.122.144.115:8888/newlive/live/hls/10/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV9
+http://221.221.137.78:8000/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV9
+http://110.72.74.107:808/hls/119/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV9
+http://110.72.74.107:808/hls/119/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV9
+http://110.72.67.180:808/hls/119/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV9
+http://110.72.67.180:808/hls/119/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV9
+http://123.123.204.71:9998/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV9
 http://123.123.205.109:9998/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -564,16 +483,13 @@ http://123.123.205.109:9998/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.76.190:808/hls/119/index.m3u8
+http://112.46.85.60:8009/hls/509/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.76.190:808/hls/119/index.m3u8
+http://110.72.71.182:808/hls/119/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.71.111:808/hls/119/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.71.111:808/hls/119/index.m3u8
+http://110.72.71.182:808/hls/119/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV9
 http://110.72.76.157:808/hls/119/index.m3u8
@@ -582,46 +498,34 @@ http://110.72.76.157:808/hls/119/index.m3u8
 http://110.72.76.157:808/hls/119/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV9
-http://175.8.214.163:9002/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/119/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.75.114:808/hls/119/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.75.114:808/hls/119/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.81.210:808/hls/119/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.81.210:808/hls/119/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.81.132:808/hls/119/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.81.132:808/hls/119/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.75.159:808/hls/119/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.75.159:808/hls/119/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.79.100:808/hls/119/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV9
-http://110.72.79.100:808/hls/119/index.m3u8
+http://110.72.71.111:808/hls/119/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV10
-http://110.72.71.1:808/hls/99/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV10
 http://221.7.175.154:8445/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV10
-http://218.13.170.98:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV10
+http://118.122.144.115:8888/newlive/live/hls/11/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV10
+http://221.221.137.78:8000/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV10
+http://110.72.74.107:808/hls/99/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV10
+http://110.72.67.180:808/hls/99/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV10
+http://123.123.204.71:9998/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV10
 http://123.123.205.109:9998/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -630,37 +534,34 @@ http://123.123.205.109:9998/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV10
-http://110.72.76.190:808/hls/99/index.m3u8
+http://112.46.85.60:8009/hls/506/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV10
-http://110.72.71.111:808/hls/99/index.m3u8
+http://110.72.71.182:808/hls/99/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV10
 http://110.72.76.157:808/hls/99/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV10
-http://175.8.214.163:9002/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",CCTV10
-http://110.72.75.114:808/hls/99/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV10
-http://110.72.81.210:808/hls/99/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV10
-http://110.72.81.132:808/hls/99/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV10
-http://110.72.75.159:808/hls/99/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV10
-http://110.72.79.100:808/hls/99/index.m3u8
+http://110.72.71.111:808/hls/99/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV11
-http://110.72.71.1:808/hls/100/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV11
-http://218.13.170.98:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV11
+http://118.122.144.115:8888/newlive/live/hls/12/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV11
+http://110.72.74.107:808/hls/100/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV11
+http://110.72.67.180:808/hls/100/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV11
+http://123.123.204.71:9998/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV11
 http://123.123.205.109:9998/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -669,46 +570,46 @@ http://123.123.205.109:9998/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV11
-http://42.227.91.32:9003/hls/11/index.m3u8
+http://112.46.85.60:8009/hls/11/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV11
-http://110.72.76.190:808/hls/100/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV11
-http://110.72.71.111:808/hls/100/index.m3u8
+http://110.72.71.182:808/hls/100/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV11
 http://110.72.76.157:808/hls/100/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV11
-http://175.8.214.163:9002/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",CCTV11
-http://110.72.75.114:808/hls/100/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV11
-http://110.72.81.210:808/hls/100/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV11
-http://110.72.81.132:808/hls/100/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV11
-http://110.72.75.159:808/hls/100/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV11
-http://110.72.79.100:808/hls/100/index.m3u8
+http://110.72.71.111:808/hls/100/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.71.1:808/hls/101/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.71.1:808/hls/101/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV12
 http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV12
-http://218.13.170.98:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV12
+http://118.122.144.115:8888/newlive/live/hls/13/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV12
+http://221.221.137.78:8000/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV12
+http://110.72.74.107:808/hls/101/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV12
+http://110.72.74.107:808/hls/101/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV12
+http://110.72.67.180:808/hls/101/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV12
+http://110.72.67.180:808/hls/101/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV12
+http://123.123.204.71:9998/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV12
 http://123.123.205.109:9998/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -717,16 +618,13 @@ http://123.123.205.109:9998/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.76.190:808/hls/101/index.m3u8
+http://112.46.85.60:8009/hls/507/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.76.190:808/hls/101/index.m3u8
+http://110.72.71.182:808/hls/101/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.71.111:808/hls/101/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.71.111:808/hls/101/index.m3u8
+http://110.72.71.182:808/hls/101/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV12
 http://110.72.76.157:808/hls/101/index.m3u8
@@ -735,46 +633,34 @@ http://110.72.76.157:808/hls/101/index.m3u8
 http://110.72.76.157:808/hls/101/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV12
-http://175.8.214.163:9002/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/101/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.75.114:808/hls/101/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.75.114:808/hls/101/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.81.210:808/hls/101/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.81.210:808/hls/101/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.81.132:808/hls/101/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.81.132:808/hls/101/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.75.159:808/hls/101/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.75.159:808/hls/101/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.79.100:808/hls/101/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV12
-http://110.72.79.100:808/hls/101/index.m3u8
+http://110.72.71.111:808/hls/101/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV13
-http://110.72.71.1:808/hls/106/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV13
 http://221.7.175.154:8445/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV13
-http://218.13.170.98:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV13
+http://118.122.144.115:8888/newlive/live/hls/14/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV13
+http://221.221.137.78:8000/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV13
+http://110.72.74.107:808/hls/106/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV13
+http://110.72.67.180:808/hls/106/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV13
+http://123.123.204.71:9998/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV13
 http://123.123.205.109:9998/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -783,37 +669,34 @@ http://123.123.205.109:9998/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV13
-http://110.72.76.190:808/hls/106/index.m3u8
+http://112.46.85.60:8009/hls/13/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV13
-http://110.72.71.111:808/hls/106/index.m3u8
+http://110.72.71.182:808/hls/106/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV13
 http://110.72.76.157:808/hls/106/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV13
-http://175.8.214.163:9002/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",CCTV13
-http://110.72.75.114:808/hls/106/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV13
-http://110.72.81.210:808/hls/106/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV13
-http://110.72.81.132:808/hls/106/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV13
-http://110.72.75.159:808/hls/106/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV13
-http://110.72.79.100:808/hls/106/index.m3u8
+http://110.72.71.111:808/hls/106/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV14
-http://110.72.71.1:808/hls/105/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV14
-http://218.13.170.98:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV14
+http://118.122.144.115:8888/newlive/live/hls/15/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV14
+http://110.72.74.107:808/hls/105/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV14
+http://110.72.67.180:808/hls/105/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV14
+http://123.123.204.71:9998/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV14
 http://123.123.205.109:9998/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -822,40 +705,31 @@ http://123.123.205.109:9998/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV14
-http://42.227.91.32:9003/hls/14/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV14
-http://110.72.76.190:808/hls/105/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV14
-http://110.72.71.111:808/hls/105/index.m3u8
+http://110.72.71.182:808/hls/105/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV14
 http://110.72.76.157:808/hls/105/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV14
-http://175.8.214.163:9002/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",CCTV14
-http://110.72.75.114:808/hls/105/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV14
-http://110.72.81.210:808/hls/105/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV14
-http://110.72.81.132:808/hls/105/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV14
-http://110.72.75.159:808/hls/105/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV14
-http://110.72.79.100:808/hls/105/index.m3u8
+http://110.72.71.111:808/hls/105/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV15
-http://110.72.71.1:808/hls/102/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV15
-http://218.13.170.98:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV15
+http://118.122.144.115:8888/newlive/live/hls/16/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV15
+http://110.72.74.107:808/hls/102/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV15
+http://110.72.67.180:808/hls/102/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",CCTV15
+http://123.123.204.71:9998/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV15
 http://123.123.205.109:9998/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -864,79 +738,82 @@ http://123.123.205.109:9998/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV15
-http://110.72.76.190:808/hls/102/index.m3u8
+http://112.46.85.60:8009/hls/15/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV15
-http://110.72.71.111:808/hls/102/index.m3u8
+http://110.72.71.182:808/hls/102/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV15
 http://110.72.76.157:808/hls/102/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV15
-http://175.8.214.163:9002/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/102/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",CCTV15
-http://110.72.75.114:808/hls/102/index.m3u8
+#EXTINF:-1 group-title="IPTV",CCTV16
+http://118.122.144.115:8888/newlive/live/hls/17/live.m3u8
 
-#EXTINF:-1 group-title="IPTV",CCTV15
-http://110.72.81.210:808/hls/102/index.m3u8
+#EXTINF:-1 group-title="IPTV",CCTV16
+http://221.221.137.78:8000/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 
-#EXTINF:-1 group-title="IPTV",CCTV15
-http://110.72.81.132:808/hls/102/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV15
-http://110.72.75.159:808/hls/102/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV15
-http://110.72.79.100:808/hls/102/index.m3u8
+#EXTINF:-1 group-title="IPTV",CCTV17
+http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV17
 http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",CCTV17
-http://218.13.170.98:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV少儿
+http://221.7.175.154:8445/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",CCTV少儿
+http://112.46.85.60:8009/hls/14/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV娱乐
-http://110.72.71.1:808/hls/66/index.m3u8
+http://110.72.74.107:808/hls/66/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV娱乐
-http://110.72.76.190:808/hls/66/index.m3u8
+http://110.72.67.180:808/hls/66/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV娱乐
-http://110.72.71.111:808/hls/66/index.m3u8
+http://110.72.71.182:808/hls/66/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV娱乐
 http://110.72.76.157:808/hls/66/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",CCTV娱乐
-http://110.72.75.114:808/hls/66/index.m3u8
+http://110.72.71.111:808/hls/66/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",CCTV娱乐
-http://110.72.81.210:808/hls/66/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV娱乐
-http://110.72.81.132:808/hls/66/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV娱乐
-http://110.72.75.159:808/hls/66/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV娱乐
-http://110.72.79.100:808/hls/66/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CCTV少儿
-http://221.7.175.154:8445/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="IPTV",CCTVNEWS
+http://112.46.85.60:8009/hls/16/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东南卫视
-http://175.8.214.163:9002/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+http://118.122.144.115:8888/newlive/live/hls/20/live.m3u8
 
-#EXTINF:-1 group-title="IPTV",东方卫视
-http://110.72.71.1:808/hls/29/index.m3u8
+#EXTINF:-1 group-title="IPTV",东南卫视
+http://112.46.85.60:8009/hls/45/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方卫视
 http://221.7.175.154:8445/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",东方卫视
-http://218.13.170.98:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",东方卫视
+http://118.122.144.115:8888/newlive/live/hls/29/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",东方卫视
+http://221.221.137.78:8000/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",东方卫视
+http://110.72.74.107:808/hls/29/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",东方卫视
+http://110.72.67.180:808/hls/29/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",东方卫视
+http://123.123.204.71:9998/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",东方卫视
 http://123.123.205.109:9998/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -945,136 +822,94 @@ http://123.123.205.109:9998/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",东方卫视
-http://110.72.76.190:808/hls/29/index.m3u8
+http://112.46.85.60:8009/hls/31/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方卫视
-http://110.72.71.111:808/hls/29/index.m3u8
+http://110.72.71.182:808/hls/29/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方卫视
 http://110.72.76.157:808/hls/29/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方卫视
-http://175.8.214.163:9002/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",东方卫视
-http://110.72.75.114:808/hls/29/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",东方卫视
-http://110.72.81.210:808/hls/29/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",东方卫视
-http://110.72.81.132:808/hls/29/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",东方卫视
-http://110.72.75.159:808/hls/29/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",东方卫视
-http://110.72.79.100:808/hls/29/index.m3u8
+http://110.72.71.111:808/hls/29/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",云南卫视
-http://110.72.71.1:808/hls/15/index.m3u8
+http://110.72.74.107:808/hls/15/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",云南卫视
-http://110.72.76.190:808/hls/15/index.m3u8
+http://110.72.67.180:808/hls/15/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",云南卫视
-http://110.72.71.111:808/hls/15/index.m3u8
+http://112.46.85.60:8009/hls/56/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",云南卫视
+http://110.72.71.182:808/hls/15/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",云南卫视
 http://110.72.76.157:808/hls/15/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",云南卫视
-http://175.8.214.163:9002/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",云南卫视
-http://110.72.75.114:808/hls/15/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",云南卫视
-http://110.72.81.210:808/hls/15/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",云南卫视
-http://110.72.81.132:808/hls/15/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",云南卫视
-http://110.72.75.159:808/hls/15/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",云南卫视
-http://110.72.79.100:808/hls/15/index.m3u8
+http://110.72.71.111:808/hls/15/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",兵团卫视
-http://218.13.170.98:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
+http://222.71.55.147:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0
 
 #EXTINF:-1 group-title="IPTV",内蒙古卫视
-http://218.13.170.98:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+http://112.46.85.60:8009/hls/60/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",内蒙古卫视
-http://42.227.91.32:9003/hls/54/index.m3u8
+http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0
 
 #EXTINF:-1 group-title="IPTV",农林卫视
-http://110.72.71.1:808/hls/18/index.m3u8
+http://110.72.74.107:808/hls/18/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",农林卫视
-http://110.72.76.190:808/hls/18/index.m3u8
+http://110.72.67.180:808/hls/18/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",农林卫视
-http://110.72.71.111:808/hls/18/index.m3u8
+http://112.46.85.60:8009/hls/27/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",农林卫视
+http://110.72.71.182:808/hls/18/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",农林卫视
 http://110.72.76.157:808/hls/18/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",农林卫视
-http://110.72.75.114:808/hls/18/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",农林卫视
-http://110.72.81.210:808/hls/18/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",农林卫视
-http://110.72.81.132:808/hls/18/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",农林卫视
-http://110.72.75.159:808/hls/18/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",农林卫视
-http://110.72.79.100:808/hls/18/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰卫视
-http://110.72.71.1:808/hls/249449646/index.m3u8
+http://110.72.71.111:808/hls/18/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰卫视
 http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",凤凰卫视
-http://110.72.76.190:808/hls/249449646/index.m3u8
+http://110.72.74.107:808/hls/249449646/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰卫视
-http://110.72.71.111:808/hls/249449646/index.m3u8
+http://110.72.67.180:808/hls/249449646/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",凤凰卫视
+http://110.72.71.182:808/hls/249449646/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰卫视
 http://110.72.76.157:808/hls/249449646/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰卫视
-http://110.72.75.114:808/hls/249449646/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰卫视
-http://110.72.81.210:808/hls/249449646/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰卫视
-http://110.72.81.132:808/hls/249449646/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰卫视
-http://110.72.75.159:808/hls/249449646/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰卫视
-http://110.72.79.100:808/hls/249449646/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京卫视
-http://110.72.71.1:808/hls/137/index.m3u8
+http://110.72.71.111:808/hls/249449646/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京卫视
 http://221.7.175.154:8445/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",北京卫视
-http://218.13.170.98:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+http://221.221.137.78:8000/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",北京卫视
+http://110.72.74.107:808/hls/137/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",北京卫视
+http://110.72.67.180:808/hls/137/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",北京卫视
+http://123.123.204.71:9998/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",北京卫视
 http://123.123.205.109:9998/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1083,145 +918,91 @@ http://123.123.205.109:9998/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",北京卫视
-http://42.227.91.32:9003/hls/31/index.m3u8
+http://112.46.85.60:8009/hls/35/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京卫视
-http://110.72.76.190:808/hls/137/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京卫视
-http://110.72.71.111:808/hls/137/index.m3u8
+http://110.72.71.182:808/hls/137/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京卫视
 http://110.72.76.157:808/hls/137/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京卫视
-http://175.8.214.163:9002/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",北京卫视
-http://110.72.75.114:808/hls/137/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京卫视
-http://110.72.81.210:808/hls/137/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京卫视
-http://110.72.81.132:808/hls/137/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京卫视
-http://110.72.75.159:808/hls/137/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京卫视
-http://110.72.79.100:808/hls/137/index.m3u8
+http://110.72.71.111:808/hls/137/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",南方卫视
-http://110.72.71.1:808/hls/81/index.m3u8
+http://110.72.74.107:808/hls/81/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",南方卫视
-http://110.72.76.190:808/hls/81/index.m3u8
+http://110.72.67.180:808/hls/81/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",南方卫视
-http://110.72.71.111:808/hls/81/index.m3u8
+http://110.72.71.182:808/hls/81/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",南方卫视
 http://110.72.76.157:808/hls/81/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",南方卫视
-http://110.72.75.114:808/hls/81/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",南方卫视
-http://110.72.81.210:808/hls/81/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",南方卫视
-http://110.72.81.132:808/hls/81/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",南方卫视
-http://110.72.75.159:808/hls/81/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",南方卫视
-http://110.72.79.100:808/hls/81/index.m3u8
+http://110.72.71.111:808/hls/81/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",厦门卫视
-http://110.72.71.1:808/hls/122/index.m3u8
+http://118.122.144.115:8888/newlive/live/hls/28/live.m3u8
 
 #EXTINF:-1 group-title="IPTV",厦门卫视
-http://110.72.76.190:808/hls/122/index.m3u8
+http://110.72.74.107:808/hls/122/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",厦门卫视
-http://110.72.71.111:808/hls/122/index.m3u8
+http://110.72.67.180:808/hls/122/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",厦门卫视
+http://110.72.71.182:808/hls/122/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",厦门卫视
 http://110.72.76.157:808/hls/122/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",厦门卫视
-http://110.72.75.114:808/hls/122/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",厦门卫视
-http://110.72.81.210:808/hls/122/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",厦门卫视
-http://110.72.81.132:808/hls/122/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",厦门卫视
-http://110.72.75.159:808/hls/122/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",厦门卫视
-http://110.72.79.100:808/hls/122/index.m3u8
+http://110.72.71.111:808/hls/122/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",吉林卫视
 http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",吉林卫视
-http://218.13.170.98:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",吉林卫视
-http://42.227.91.32:9003/hls/48/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",吉林卫视
-http://175.8.214.163:9002/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",四川卫视
-http://110.72.71.1:808/hls/44/index.m3u8
+http://112.46.85.60:8009/hls/48/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",四川卫视
 http://221.7.175.154:8445/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",四川卫视
-http://218.13.170.98:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.74.107:808/hls/44/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",四川卫视
-http://110.72.76.190:808/hls/44/index.m3u8
+http://110.72.67.180:808/hls/44/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",四川卫视
-http://110.72.71.111:808/hls/44/index.m3u8
+http://112.46.85.60:8009/hls/41/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",四川卫视
+http://110.72.71.182:808/hls/44/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",四川卫视
 http://110.72.76.157:808/hls/44/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",四川卫视
-http://175.8.214.163:9002/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/44/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",四川卫视
-http://110.72.75.114:808/hls/44/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",四川卫视
-http://110.72.81.210:808/hls/44/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",四川卫视
-http://110.72.81.132:808/hls/44/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",四川卫视
-http://110.72.75.159:808/hls/44/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",四川卫视
-http://110.72.79.100:808/hls/44/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",天津卫视
-http://110.72.71.1:808/hls/20/index.m3u8
+#EXTINF:-1 group-title="IPTV",大湾区卫视
+http://183.57.248.36:8183/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",天津卫视
 http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",天津卫视
-http://218.13.170.98:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.74.107:808/hls/20/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",天津卫视
+http://110.72.67.180:808/hls/20/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",天津卫视
+http://123.123.204.71:9998/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",天津卫视
 http://123.123.205.109:9998/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1230,103 +1011,70 @@ http://123.123.205.109:9998/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",天津卫视
-http://42.227.91.32:9003/hls/32/index.m3u8
+http://112.46.85.60:8009/hls/44/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",天津卫视
-http://110.72.76.190:808/hls/20/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",天津卫视
-http://110.72.71.111:808/hls/20/index.m3u8
+http://110.72.71.182:808/hls/20/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",天津卫视
 http://110.72.76.157:808/hls/20/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",天津卫视
-http://175.8.214.163:9002/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",天津卫视
-http://110.72.75.114:808/hls/20/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",天津卫视
-http://110.72.81.210:808/hls/20/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",天津卫视
-http://110.72.81.132:808/hls/20/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",天津卫视
-http://110.72.75.159:808/hls/20/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",天津卫视
-http://110.72.79.100:808/hls/20/index.m3u8
+http://110.72.71.111:808/hls/20/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",宁夏卫视
-http://110.72.71.1:808/hls/50/index.m3u8
+http://110.72.74.107:808/hls/50/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",宁夏卫视
-http://218.13.170.98:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.67.180:808/hls/50/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",宁夏卫视
-http://110.72.76.190:808/hls/50/index.m3u8
+http://112.46.85.60:8009/hls/52/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",宁夏卫视
-http://110.72.71.111:808/hls/50/index.m3u8
+http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
+
+#EXTINF:-1 group-title="IPTV",宁夏卫视
+http://110.72.71.182:808/hls/50/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",宁夏卫视
 http://110.72.76.157:808/hls/50/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",宁夏卫视
-http://175.8.214.163:9002/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",宁夏卫视
-http://110.72.75.114:808/hls/50/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",宁夏卫视
-http://110.72.81.210:808/hls/50/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",宁夏卫视
-http://110.72.81.132:808/hls/50/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",宁夏卫视
-http://110.72.75.159:808/hls/50/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",宁夏卫视
-http://110.72.79.100:808/hls/50/index.m3u8
+http://110.72.71.111:808/hls/50/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",安多卫视
-http://110.72.71.1:808/hls/4/index.m3u8
+http://110.72.74.107:808/hls/4/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",安多卫视
-http://110.72.76.190:808/hls/4/index.m3u8
+http://110.72.67.180:808/hls/4/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",安多卫视
-http://110.72.71.111:808/hls/4/index.m3u8
+http://110.72.71.182:808/hls/4/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",安多卫视
 http://110.72.76.157:808/hls/4/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",安多卫视
-http://110.72.75.114:808/hls/4/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",安多卫视
-http://110.72.81.210:808/hls/4/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",安多卫视
-http://110.72.81.132:808/hls/4/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",安多卫视
-http://110.72.75.159:808/hls/4/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",安多卫视
-http://110.72.79.100:808/hls/4/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",安徽卫视
-http://110.72.71.1:808/hls/145/index.m3u8
+http://110.72.71.111:808/hls/4/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",安徽卫视
 http://221.7.175.154:8445/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",安徽卫视
-http://218.13.170.98:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",安徽卫视
+http://118.122.144.115:8888/newlive/live/hls/40/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",安徽卫视
+http://110.72.74.107:808/hls/145/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",安徽卫视
+http://110.72.67.180:808/hls/145/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",安徽卫视
+http://123.123.204.71:9998/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",安徽卫视
 http://123.123.205.109:9998/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1335,40 +1083,31 @@ http://123.123.205.109:9998/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",安徽卫视
-http://42.227.91.32:9003/hls/34/index.m3u8
+http://112.46.85.60:8009/hls/42/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",安徽卫视
-http://110.72.76.190:808/hls/145/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",安徽卫视
-http://110.72.71.111:808/hls/145/index.m3u8
+http://110.72.71.182:808/hls/145/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",安徽卫视
 http://110.72.76.157:808/hls/145/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",安徽卫视
-http://175.8.214.163:9002/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",安徽卫视
-http://110.72.75.114:808/hls/145/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",安徽卫视
-http://110.72.81.210:808/hls/145/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",安徽卫视
-http://110.72.81.132:808/hls/145/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",安徽卫视
-http://110.72.75.159:808/hls/145/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",安徽卫视
-http://110.72.79.100:808/hls/145/index.m3u8
+http://110.72.71.111:808/hls/145/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东卫视
-http://110.72.71.1:808/hls/35/index.m3u8
+http://118.122.144.115:8888/newlive/live/hls/35/live.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东卫视
-http://218.13.170.98:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+http://221.221.137.78:8000/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",山东卫视
+http://110.72.74.107:808/hls/35/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",山东卫视
+http://110.72.67.180:808/hls/35/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",山东卫视
+http://123.123.204.71:9998/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",山东卫视
 http://123.123.205.109:9998/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1377,43 +1116,28 @@ http://123.123.205.109:9998/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",山东卫视
-http://42.227.91.32:9003/hls/33/index.m3u8
+http://112.46.85.60:8009/hls/40/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东卫视
-http://110.72.76.190:808/hls/35/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东卫视
-http://110.72.71.111:808/hls/35/index.m3u8
+http://110.72.71.182:808/hls/35/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东卫视
 http://110.72.76.157:808/hls/35/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东卫视
-http://175.8.214.163:9002/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",山东卫视
-http://110.72.75.114:808/hls/35/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东卫视
-http://110.72.81.210:808/hls/35/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东卫视
-http://110.72.81.132:808/hls/35/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东卫视
-http://110.72.75.159:808/hls/35/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东卫视
-http://110.72.79.100:808/hls/35/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山西卫视
-http://110.72.71.1:808/hls/42/index.m3u8
+http://110.72.71.111:808/hls/35/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山西卫视
 http://221.7.175.154:8445/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",山西卫视
-http://218.13.170.98:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.74.107:808/hls/42/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",山西卫视
+http://110.72.67.180:808/hls/42/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",山西卫视
+http://123.123.204.71:9998/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",山西卫视
 http://123.123.205.109:9998/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1422,40 +1146,37 @@ http://123.123.205.109:9998/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",山西卫视
-http://110.72.76.190:808/hls/42/index.m3u8
+http://112.46.85.60:8009/hls/49/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山西卫视
-http://110.72.71.111:808/hls/42/index.m3u8
+http://110.72.71.182:808/hls/42/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山西卫视
 http://110.72.76.157:808/hls/42/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山西卫视
-http://175.8.214.163:9002/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",山西卫视
-http://110.72.75.114:808/hls/42/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山西卫视
-http://110.72.81.210:808/hls/42/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山西卫视
-http://110.72.81.132:808/hls/42/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山西卫视
-http://110.72.75.159:808/hls/42/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山西卫视
-http://110.72.79.100:808/hls/42/index.m3u8
+http://110.72.71.111:808/hls/42/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东卫视
-http://110.72.71.1:808/hls/11/index.m3u8
+http://113.90.154.189:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",广东卫视
 http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",广东卫视
-http://218.13.170.98:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",广东卫视
+http://118.122.144.115:8888/newlive/live/hls/34/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",广东卫视
+http://110.72.74.107:808/hls/11/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",广东卫视
+http://110.72.67.180:808/hls/11/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",广东卫视
+http://123.123.204.71:9998/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",广东卫视
 http://123.123.205.109:9998/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1464,136 +1185,100 @@ http://123.123.205.109:9998/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",广东卫视
-http://110.72.76.190:808/hls/11/index.m3u8
+http://112.46.85.60:8009/hls/36/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东卫视
-http://110.72.71.111:808/hls/11/index.m3u8
+http://110.72.71.182:808/hls/11/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东卫视
 http://110.72.76.157:808/hls/11/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东卫视
-http://175.8.214.163:9002/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",广东卫视
-http://110.72.75.114:808/hls/11/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东卫视
-http://110.72.81.210:808/hls/11/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东卫视
-http://110.72.81.132:808/hls/11/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东卫视
-http://110.72.75.159:808/hls/11/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东卫视
-http://110.72.79.100:808/hls/11/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西卫视
-http://110.72.71.1:808/hls/9/index.m3u8
+http://110.72.71.111:808/hls/11/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西卫视
 http://221.7.175.154:8445/tsfile/live/0113_2.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",广西卫视
-http://218.13.170.98:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.74.107:808/hls/9/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西卫视
-http://110.72.76.190:808/hls/9/index.m3u8
+http://110.72.67.180:808/hls/9/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西卫视
-http://110.72.71.111:808/hls/9/index.m3u8
+http://112.46.85.60:8009/hls/53/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",广西卫视
+http://110.72.71.182:808/hls/9/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西卫视
 http://110.72.76.157:808/hls/9/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西卫视
-http://175.8.214.163:9002/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",广西卫视
-http://110.72.75.114:808/hls/9/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西卫视
-http://110.72.81.210:808/hls/9/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西卫视
-http://110.72.81.132:808/hls/9/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西卫视
-http://110.72.75.159:808/hls/9/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西卫视
-http://110.72.79.100:808/hls/9/index.m3u8
+http://110.72.71.111:808/hls/9/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",新疆卫视
-http://218.13.170.98:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
+http://112.46.85.60:8009/hls/61/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",新疆卫视
-http://175.8.214.163:9002/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
+http://222.71.55.147:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0
 
 #EXTINF:-1 group-title="IPTV",旅游卫视
-http://110.72.71.1:808/hls/1/index.m3u8
+http://221.221.137.78:8000/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",旅游卫视
-http://110.72.76.190:808/hls/1/index.m3u8
+http://110.72.74.107:808/hls/1/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",旅游卫视
-http://110.72.71.111:808/hls/1/index.m3u8
+http://110.72.67.180:808/hls/1/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",旅游卫视
+http://112.46.85.60:8009/hls/57/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",旅游卫视
+http://110.72.71.182:808/hls/1/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",旅游卫视
 http://110.72.76.157:808/hls/1/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",旅游卫视
-http://110.72.75.114:808/hls/1/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",旅游卫视
-http://110.72.81.210:808/hls/1/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",旅游卫视
-http://110.72.81.132:808/hls/1/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",旅游卫视
-http://110.72.75.159:808/hls/1/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",旅游卫视
-http://110.72.79.100:808/hls/1/index.m3u8
+http://110.72.71.111:808/hls/1/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",星空卫视
-http://110.72.71.1:808/hls/226879611/index.m3u8
+http://110.72.74.107:808/hls/226879611/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",星空卫视
-http://110.72.76.190:808/hls/226879611/index.m3u8
+http://110.72.67.180:808/hls/226879611/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",星空卫视
-http://110.72.71.111:808/hls/226879611/index.m3u8
+http://110.72.71.182:808/hls/226879611/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",星空卫视
 http://110.72.76.157:808/hls/226879611/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",星空卫视
-http://110.72.75.114:808/hls/226879611/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",星空卫视
-http://110.72.81.210:808/hls/226879611/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",星空卫视
-http://110.72.81.132:808/hls/226879611/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",星空卫视
-http://110.72.75.159:808/hls/226879611/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",星空卫视
-http://110.72.79.100:808/hls/226879611/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江苏卫视
-http://110.72.71.1:808/hls/30/index.m3u8
+http://110.72.71.111:808/hls/226879611/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江苏卫视
 http://221.7.175.154:8445/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",江苏卫视
-http://218.13.170.98:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",江苏卫视
+http://118.122.144.115:8888/newlive/live/hls/31/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",江苏卫视
+http://221.221.137.78:8000/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",江苏卫视
+http://110.72.74.107:808/hls/30/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",江苏卫视
+http://110.72.67.180:808/hls/30/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",江苏卫视
+http://123.123.204.71:9998/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",江苏卫视
 http://123.123.205.109:9998/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1602,76 +1287,58 @@ http://123.123.205.109:9998/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",江苏卫视
-http://110.72.76.190:808/hls/30/index.m3u8
+http://112.46.85.60:8009/hls/33/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江苏卫视
-http://110.72.71.111:808/hls/30/index.m3u8
+http://110.72.71.182:808/hls/30/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江苏卫视
 http://110.72.76.157:808/hls/30/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江苏卫视
-http://175.8.214.163:9002/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",江苏卫视
-http://110.72.75.114:808/hls/30/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江苏卫视
-http://110.72.81.210:808/hls/30/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江苏卫视
-http://110.72.81.132:808/hls/30/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江苏卫视
-http://110.72.75.159:808/hls/30/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江苏卫视
-http://110.72.79.100:808/hls/30/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江西卫视
-http://110.72.71.1:808/hls/41/index.m3u8
+http://110.72.71.111:808/hls/30/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江西卫视
 http://221.7.175.154:8445/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",江西卫视
-http://218.13.170.98:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+http://221.221.137.78:8000/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",江西卫视
-http://110.72.76.190:808/hls/41/index.m3u8
+http://110.72.74.107:808/hls/41/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江西卫视
-http://110.72.71.111:808/hls/41/index.m3u8
+http://110.72.67.180:808/hls/41/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",江西卫视
+http://112.46.85.60:8009/hls/47/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",江西卫视
+http://110.72.71.182:808/hls/41/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江西卫视
 http://110.72.76.157:808/hls/41/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江西卫视
-http://175.8.214.163:9002/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",江西卫视
-http://110.72.75.114:808/hls/41/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江西卫视
-http://110.72.81.210:808/hls/41/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江西卫视
-http://110.72.81.132:808/hls/41/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江西卫视
-http://110.72.75.159:808/hls/41/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江西卫视
-http://110.72.79.100:808/hls/41/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河北卫视
-http://110.72.71.1:808/hls/51/index.m3u8
+http://110.72.71.111:808/hls/41/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",河北卫视
 http://221.7.175.154:8445/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",河北卫视
-http://218.13.170.98:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+http://118.122.144.115:8888/newlive/live/hls/33/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",河北卫视
+http://221.221.137.78:8000/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",河北卫视
+http://110.72.74.107:808/hls/51/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",河北卫视
+http://110.72.67.180:808/hls/51/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",河北卫视
+http://123.123.204.71:9998/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",河北卫视
 http://123.123.205.109:9998/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1680,76 +1347,58 @@ http://123.123.205.109:9998/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",河北卫视
-http://110.72.76.190:808/hls/51/index.m3u8
+http://112.46.85.60:8009/hls/55/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",河北卫视
-http://110.72.71.111:808/hls/51/index.m3u8
+http://110.72.71.182:808/hls/51/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",河北卫视
 http://110.72.76.157:808/hls/51/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",河北卫视
-http://175.8.214.163:9002/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",河北卫视
-http://110.72.75.114:808/hls/51/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河北卫视
-http://110.72.81.210:808/hls/51/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河北卫视
-http://110.72.81.132:808/hls/51/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河北卫视
-http://110.72.75.159:808/hls/51/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河北卫视
-http://110.72.79.100:808/hls/51/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河南卫视
-http://110.72.71.1:808/hls/49/index.m3u8
+http://110.72.71.111:808/hls/51/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",河南卫视
 http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",河南卫视
-http://110.72.76.190:808/hls/49/index.m3u8
+http://221.221.137.78:8000/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",河南卫视
-http://110.72.71.111:808/hls/49/index.m3u8
+http://110.72.74.107:808/hls/49/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",河南卫视
+http://110.72.67.180:808/hls/49/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",河南卫视
+http://112.46.85.60:8009/hls/46/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",河南卫视
+http://110.72.71.182:808/hls/49/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",河南卫视
 http://110.72.76.157:808/hls/49/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",河南卫视
-http://175.8.214.163:9002/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",河南卫视
-http://110.72.75.114:808/hls/49/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河南卫视
-http://110.72.81.210:808/hls/49/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河南卫视
-http://110.72.81.132:808/hls/49/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河南卫视
-http://110.72.75.159:808/hls/49/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河南卫视
-http://110.72.79.100:808/hls/49/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河南卫视4K
-http://42.227.91.32:9003/hls/100/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",浙江卫视
-http://110.72.71.1:808/hls/34/index.m3u8
+http://110.72.71.111:808/hls/49/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",浙江卫视
 http://221.7.175.154:8445/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",浙江卫视
-http://218.13.170.98:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",浙江卫视
+http://118.122.144.115:8888/newlive/live/hls/32/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",浙江卫视
+http://110.72.74.107:808/hls/34/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",浙江卫视
+http://110.72.67.180:808/hls/34/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",浙江卫视
+http://123.123.204.71:9998/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",浙江卫视
 http://123.123.205.109:9998/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1758,79 +1407,64 @@ http://123.123.205.109:9998/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",浙江卫视
-http://110.72.76.190:808/hls/34/index.m3u8
+http://112.46.85.60:8009/hls/34/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",浙江卫视
-http://110.72.71.111:808/hls/34/index.m3u8
+http://110.72.71.182:808/hls/34/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",浙江卫视
 http://110.72.76.157:808/hls/34/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",浙江卫视
-http://175.8.214.163:9002/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",浙江卫视
-http://110.72.75.114:808/hls/34/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",浙江卫视
-http://110.72.81.210:808/hls/34/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",浙江卫视
-http://110.72.81.132:808/hls/34/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",浙江卫视
-http://110.72.75.159:808/hls/34/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",浙江卫视
-http://110.72.79.100:808/hls/34/index.m3u8
+http://110.72.71.111:808/hls/34/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",海南卫视
 http://221.7.175.154:8445/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
 
-#EXTINF:-1 group-title="IPTV",海南卫视
-http://218.13.170.98:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",海南卫视
-http://175.8.214.163:9002/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="IPTV",海峡卫视
+http://118.122.144.115:8888/newlive/live/hls/27/live.m3u8
 
 #EXTINF:-1 group-title="IPTV",海峡卫视
-http://110.72.71.1:808/hls/590478925/index.m3u8
+http://110.72.74.107:808/hls/590478925/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",海峡卫视
-http://110.72.76.190:808/hls/590478925/index.m3u8
+http://110.72.67.180:808/hls/590478925/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",海峡卫视
-http://110.72.71.111:808/hls/590478925/index.m3u8
+http://110.72.71.182:808/hls/590478925/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",海峡卫视
 http://110.72.76.157:808/hls/590478925/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",海峡卫视
-http://110.72.75.114:808/hls/590478925/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",海峡卫视
-http://110.72.81.210:808/hls/590478925/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",海峡卫视
-http://110.72.81.132:808/hls/590478925/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",海峡卫视
-http://110.72.75.159:808/hls/590478925/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",海峡卫视
-http://110.72.79.100:808/hls/590478925/index.m3u8
+http://110.72.71.111:808/hls/590478925/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.71.1:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.71.1:808/hls/1033/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",深圳卫视
 http://221.7.175.154:8445/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",深圳卫视
-http://218.13.170.98:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+http://118.122.144.115:8888/newlive/live/hls/37/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",深圳卫视
+http://221.221.137.78:8000/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",深圳卫视
+http://110.72.74.107:808/hls/1033/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",深圳卫视
+http://110.72.74.107:808/hls/1033/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",深圳卫视
+http://110.72.67.180:808/hls/1033/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",深圳卫视
+http://110.72.67.180:808/hls/1033/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",深圳卫视
+http://123.123.204.71:9998/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",深圳卫视
 http://123.123.205.109:9998/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1839,19 +1473,13 @@ http://123.123.205.109:9998/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",深圳卫视
-http://42.227.91.32:9003/hls/35/index.m3u8
+http://112.46.85.60:8009/hls/37/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.76.190:808/hls/1033/index.m3u8
+http://110.72.71.182:808/hls/1033/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.76.190:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.71.111:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.71.111:808/hls/1033/index.m3u8
+http://110.72.71.182:808/hls/1033/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",深圳卫视
 http://110.72.76.157:808/hls/1033/index.m3u8
@@ -1860,46 +1488,25 @@ http://110.72.76.157:808/hls/1033/index.m3u8
 http://110.72.76.157:808/hls/1033/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",深圳卫视
-http://175.8.214.163:9002/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/1033/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.75.114:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.75.114:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.81.210:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.81.210:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.81.132:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.81.132:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.75.159:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.75.159:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.79.100:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳卫视
-http://110.72.79.100:808/hls/1033/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖北卫视
-http://110.72.71.1:808/hls/27/index.m3u8
+http://110.72.71.111:808/hls/1033/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖北卫视
 http://221.7.175.154:8445/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",湖北卫视
-http://218.13.170.98:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+http://118.122.144.115:8888/newlive/live/hls/36/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",湖北卫视
+http://110.72.74.107:808/hls/27/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",湖北卫视
+http://110.72.67.180:808/hls/27/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",湖北卫视
+http://123.123.204.71:9998/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",湖北卫视
 http://123.123.205.109:9998/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1908,43 +1515,34 @@ http://123.123.205.109:9998/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",湖北卫视
-http://42.227.91.32:9003/hls/37/index.m3u8
+http://112.46.85.60:8009/hls/39/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖北卫视
-http://110.72.76.190:808/hls/27/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖北卫视
-http://110.72.71.111:808/hls/27/index.m3u8
+http://110.72.71.182:808/hls/27/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖北卫视
 http://110.72.76.157:808/hls/27/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖北卫视
-http://175.8.214.163:9002/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",湖北卫视
-http://110.72.75.114:808/hls/27/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖北卫视
-http://110.72.81.210:808/hls/27/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖北卫视
-http://110.72.81.132:808/hls/27/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖北卫视
-http://110.72.75.159:808/hls/27/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖北卫视
-http://110.72.79.100:808/hls/27/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖南卫视
-http://110.72.71.1:808/hls/25/index.m3u8
+http://110.72.71.111:808/hls/27/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖南卫视
 http://221.7.175.154:8445/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",湖南卫视
-http://218.13.170.98:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",湖南卫视
+http://118.122.144.115:8888/newlive/live/hls/30/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",湖南卫视
+http://110.72.74.107:808/hls/25/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",湖南卫视
+http://110.72.67.180:808/hls/25/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",湖南卫视
+http://123.123.204.71:9998/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",湖南卫视
 http://123.123.205.109:9998/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1953,112 +1551,76 @@ http://123.123.205.109:9998/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",湖南卫视
-http://110.72.76.190:808/hls/25/index.m3u8
+http://112.46.85.60:8009/hls/32/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖南卫视
-http://110.72.71.111:808/hls/25/index.m3u8
+http://110.72.71.182:808/hls/25/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖南卫视
 http://110.72.76.157:808/hls/25/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖南卫视
-http://175.8.214.163:9002/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/25/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",湖南卫视
-http://110.72.75.114:808/hls/25/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖南卫视
-http://110.72.81.210:808/hls/25/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖南卫视
-http://110.72.81.132:808/hls/25/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖南卫视
-http://110.72.75.159:808/hls/25/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖南卫视
-http://110.72.79.100:808/hls/25/index.m3u8
+#EXTINF:-1 group-title="IPTV",珠江卫视设定
+http://183.57.248.36:8183/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",甘肃卫视
-http://110.72.71.1:808/hls/19/index.m3u8
+http://110.72.74.107:808/hls/19/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",甘肃卫视
-http://218.13.170.98:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.67.180:808/hls/19/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",甘肃卫视
-http://42.227.91.32:9003/hls/51/index.m3u8
+http://112.46.85.60:8009/hls/51/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",甘肃卫视
-http://110.72.76.190:808/hls/19/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",甘肃卫视
-http://110.72.71.111:808/hls/19/index.m3u8
+http://110.72.71.182:808/hls/19/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",甘肃卫视
 http://110.72.76.157:808/hls/19/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",甘肃卫视
-http://110.72.75.114:808/hls/19/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",甘肃卫视
-http://110.72.81.210:808/hls/19/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",甘肃卫视
-http://110.72.81.132:808/hls/19/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",甘肃卫视
-http://110.72.75.159:808/hls/19/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",甘肃卫视
-http://110.72.79.100:808/hls/19/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",福建东南卫视
-http://218.13.170.98:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/19/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",福建卫视
-http://110.72.71.1:808/hls/121/index.m3u8
+http://110.72.74.107:808/hls/121/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",福建卫视
-http://110.72.76.190:808/hls/121/index.m3u8
+http://110.72.67.180:808/hls/121/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",福建卫视
-http://110.72.71.111:808/hls/121/index.m3u8
+http://110.72.71.182:808/hls/121/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",福建卫视
 http://110.72.76.157:808/hls/121/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",福建卫视
-http://110.72.75.114:808/hls/121/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",福建卫视
-http://110.72.81.210:808/hls/121/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",福建卫视
-http://110.72.81.132:808/hls/121/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",福建卫视
-http://110.72.75.159:808/hls/121/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",福建卫视
-http://110.72.79.100:808/hls/121/index.m3u8
+http://110.72.71.111:808/hls/121/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",西藏卫视
 http://221.7.175.154:8445/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",西藏卫视
-http://218.13.170.98:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+http://112.46.85.60:8009/hls/59/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",西藏卫视
-http://175.8.214.163:9002/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",贵州卫视
-http://110.72.71.1:808/hls/52/index.m3u8
+http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0
 
 #EXTINF:-1 group-title="IPTV",贵州卫视
 http://221.7.175.154:8445/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",贵州卫视
-http://218.13.170.98:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+http://118.122.144.115:8888/newlive/live/hls/39/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",贵州卫视
+http://110.72.74.107:808/hls/52/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",贵州卫视
+http://110.72.67.180:808/hls/52/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",贵州卫视
+http://123.123.204.71:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",贵州卫视
 http://123.123.205.109:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2067,43 +1629,28 @@ http://123.123.205.109:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",贵州卫视
-http://42.227.91.32:9003/hls/41/index.m3u8
+http://112.46.85.60:8009/hls/50/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",贵州卫视
-http://110.72.76.190:808/hls/52/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",贵州卫视
-http://110.72.71.111:808/hls/52/index.m3u8
+http://110.72.71.182:808/hls/52/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",贵州卫视
 http://110.72.76.157:808/hls/52/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",贵州卫视
-http://175.8.214.163:9002/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",贵州卫视
-http://110.72.75.114:808/hls/52/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",贵州卫视
-http://110.72.81.210:808/hls/52/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",贵州卫视
-http://110.72.81.132:808/hls/52/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",贵州卫视
-http://110.72.75.159:808/hls/52/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",贵州卫视
-http://110.72.79.100:808/hls/52/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",辽宁卫视
-http://110.72.71.1:808/hls/2/index.m3u8
+http://110.72.71.111:808/hls/52/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",辽宁卫视
 http://221.7.175.154:8445/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",辽宁卫视
-http://218.13.170.98:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.74.107:808/hls/2/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",辽宁卫视
+http://110.72.67.180:808/hls/2/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",辽宁卫视
+http://123.123.204.71:9998/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",辽宁卫视
 http://123.123.205.109:9998/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2112,43 +1659,31 @@ http://123.123.205.109:9998/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",辽宁卫视
-http://42.227.91.32:9003/hls/42/index.m3u8
+http://112.46.85.60:8009/hls/54/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",辽宁卫视
-http://110.72.76.190:808/hls/2/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",辽宁卫视
-http://110.72.71.111:808/hls/2/index.m3u8
+http://110.72.71.182:808/hls/2/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",辽宁卫视
 http://110.72.76.157:808/hls/2/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",辽宁卫视
-http://175.8.214.163:9002/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",辽宁卫视
-http://110.72.75.114:808/hls/2/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",辽宁卫视
-http://110.72.81.210:808/hls/2/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",辽宁卫视
-http://110.72.81.132:808/hls/2/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",辽宁卫视
-http://110.72.75.159:808/hls/2/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",辽宁卫视
-http://110.72.79.100:808/hls/2/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",重庆卫视
-http://110.72.71.1:808/hls/33/index.m3u8
+http://110.72.71.111:808/hls/2/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",重庆卫视
 http://221.7.175.154:8445/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",重庆卫视
-http://218.13.170.98:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.57.248.36:8183/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 group-title="IPTV",重庆卫视
+http://110.72.74.107:808/hls/33/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",重庆卫视
+http://110.72.67.180:808/hls/33/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",重庆卫视
+http://123.123.204.71:9998/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",重庆卫视
 http://123.123.205.109:9998/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2157,43 +1692,31 @@ http://123.123.205.109:9998/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",重庆卫视
-http://42.227.91.32:9003/hls/44/index.m3u8
+http://112.46.85.60:8009/hls/43/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",重庆卫视
-http://110.72.76.190:808/hls/33/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",重庆卫视
-http://110.72.71.111:808/hls/33/index.m3u8
+http://110.72.71.182:808/hls/33/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",重庆卫视
 http://110.72.76.157:808/hls/33/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",重庆卫视
-http://175.8.214.163:9002/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",重庆卫视
-http://110.72.75.114:808/hls/33/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",重庆卫视
-http://110.72.81.210:808/hls/33/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",重庆卫视
-http://110.72.81.132:808/hls/33/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",重庆卫视
-http://110.72.75.159:808/hls/33/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",重庆卫视
-http://110.72.79.100:808/hls/33/index.m3u8
+http://110.72.71.111:808/hls/33/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.71.1:808/hls/17/index.m3u8
+http://110.72.74.107:808/hls/17/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.71.1:808/hls/17/index.m3u8
+http://110.72.74.107:808/hls/17/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",陕西卫视
-http://218.13.170.98:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.67.180:808/hls/17/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",陕西卫视
+http://110.72.67.180:808/hls/17/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",陕西卫视
+http://123.123.204.71:9998/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",陕西卫视
 http://123.123.205.109:9998/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2202,10 +1725,22 @@ http://123.123.205.109:9998/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.194.32:9998/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.76.190:808/hls/17/index.m3u8
+http://112.46.85.60:8009/hls/17/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.76.190:808/hls/17/index.m3u8
+http://222.71.55.147:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
+
+#EXTINF:-1 group-title="IPTV",陕西卫视
+http://110.72.71.182:808/hls/17/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",陕西卫视
+http://110.72.71.182:808/hls/17/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",陕西卫视
+http://110.72.76.157:808/hls/17/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",陕西卫视
+http://110.72.76.157:808/hls/17/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",陕西卫视
 http://110.72.71.111:808/hls/17/index.m3u8
@@ -2213,527 +1748,296 @@ http://110.72.71.111:808/hls/17/index.m3u8
 #EXTINF:-1 group-title="IPTV",陕西卫视
 http://110.72.71.111:808/hls/17/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.76.157:808/hls/17/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.76.157:808/hls/17/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://175.8.214.163:9002/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.75.114:808/hls/17/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.75.114:808/hls/17/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.81.210:808/hls/17/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.81.210:808/hls/17/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.81.132:808/hls/17/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.81.132:808/hls/17/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.75.159:808/hls/17/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.75.159:808/hls/17/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.79.100:808/hls/17/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",陕西卫视
-http://110.72.79.100:808/hls/17/index.m3u8
+#EXTINF:-1 group-title="IPTV",青海卫视
+http://110.72.74.107:808/hls/3/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",青海卫视
-http://110.72.71.1:808/hls/3/index.m3u8
+http://110.72.67.180:808/hls/3/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",青海卫视
-http://42.227.91.32:9003/hls/53/index.m3u8
+http://112.46.85.60:8009/hls/58/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",青海卫视
-http://110.72.76.190:808/hls/3/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",青海卫视
-http://110.72.71.111:808/hls/3/index.m3u8
+http://110.72.71.182:808/hls/3/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",青海卫视
 http://110.72.76.157:808/hls/3/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",青海卫视
-http://110.72.75.114:808/hls/3/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",青海卫视
-http://110.72.81.210:808/hls/3/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",青海卫视
-http://110.72.81.132:808/hls/3/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",青海卫视
-http://110.72.75.159:808/hls/3/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",青海卫视
-http://110.72.79.100:808/hls/3/index.m3u8
+http://110.72.71.111:808/hls/3/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",香港卫视
-http://110.72.71.1:808/hls/235577686/index.m3u8
+http://110.72.74.107:808/hls/235577686/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",香港卫视
-http://110.72.76.190:808/hls/235577686/index.m3u8
+http://110.72.67.180:808/hls/235577686/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",香港卫视
-http://110.72.71.111:808/hls/235577686/index.m3u8
+http://110.72.71.182:808/hls/235577686/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",香港卫视
 http://110.72.76.157:808/hls/235577686/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",香港卫视
-http://110.72.75.114:808/hls/235577686/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",香港卫视
-http://110.72.81.210:808/hls/235577686/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",香港卫视
-http://110.72.81.132:808/hls/235577686/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",香港卫视
-http://110.72.75.159:808/hls/235577686/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",香港卫视
-http://110.72.79.100:808/hls/235577686/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",黑龙江卫视
-http://110.72.71.1:808/hls/43/index.m3u8
+http://110.72.71.111:808/hls/235577686/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",黑龙江卫视
 http://221.7.175.154:8445/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",黑龙江卫视
-http://218.13.170.98:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
 
 #EXTINF:-1 group-title="IPTV",黑龙江卫视
-http://110.72.76.190:808/hls/43/index.m3u8
+http://110.72.74.107:808/hls/43/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",黑龙江卫视
-http://110.72.71.111:808/hls/43/index.m3u8
+http://110.72.67.180:808/hls/43/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",黑龙江卫视
+http://112.46.85.60:8009/hls/38/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",黑龙江卫视
+http://110.72.71.182:808/hls/43/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",黑龙江卫视
 http://110.72.76.157:808/hls/43/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",黑龙江卫视
-http://175.8.214.163:9002/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/43/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",黑龙江卫视
-http://110.72.75.114:808/hls/43/index.m3u8
+#EXTINF:-1 group-title="IPTV",1
+http://183.57.248.36:8183/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 
-#EXTINF:-1 group-title="IPTV",黑龙江卫视
-http://110.72.81.210:808/hls/43/index.m3u8
+#EXTINF:-1 group-title="IPTV",2
+http://183.57.248.36:8183/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 
-#EXTINF:-1 group-title="IPTV",黑龙江卫视
-http://110.72.81.132:808/hls/43/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",黑龙江卫视
-http://110.72.75.159:808/hls/43/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",黑龙江卫视
-http://110.72.79.100:808/hls/43/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CGTN纪录
-http://175.8.214.163:9002/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",CHC动作电影
-http://42.227.91.32:9003/hls/60/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CHC家庭影院
-http://42.227.91.32:9003/hls/61/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",CHC电影
-http://42.227.91.32:9003/hls/59/index.m3u8
+#EXTINF:-1 group-title="IPTV",CGTN
+http://118.122.144.115:8888/newlive/live/hls/18/live.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV3
-http://110.72.71.1:808/hls/2012/index.m3u8
+http://110.72.74.107:808/hls/2012/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV3
-http://110.72.76.190:808/hls/2012/index.m3u8
+http://110.72.67.180:808/hls/2012/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV3
-http://110.72.71.111:808/hls/2012/index.m3u8
+http://110.72.71.182:808/hls/2012/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV3
 http://110.72.76.157:808/hls/2012/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV3
-http://110.72.75.114:808/hls/2012/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV3
-http://110.72.81.210:808/hls/2012/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV3
-http://110.72.81.132:808/hls/2012/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV3
-http://110.72.75.159:808/hls/2012/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV3
-http://110.72.79.100:808/hls/2012/index.m3u8
+http://110.72.71.111:808/hls/2012/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV5
-http://110.72.71.1:808/hls/2014/index.m3u8
+http://110.72.74.107:808/hls/2014/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV5
-http://110.72.76.190:808/hls/2014/index.m3u8
+http://110.72.67.180:808/hls/2014/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV5
-http://110.72.71.111:808/hls/2014/index.m3u8
+http://110.72.71.182:808/hls/2014/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV5
 http://110.72.76.157:808/hls/2014/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV5
-http://110.72.75.114:808/hls/2014/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV5
-http://110.72.81.210:808/hls/2014/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV5
-http://110.72.81.132:808/hls/2014/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV5
-http://110.72.75.159:808/hls/2014/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV5
-http://110.72.79.100:808/hls/2014/index.m3u8
+http://110.72.71.111:808/hls/2014/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV6
-http://110.72.71.1:808/hls/2015/index.m3u8
+http://110.72.74.107:808/hls/2015/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV6
-http://110.72.76.190:808/hls/2015/index.m3u8
+http://110.72.67.180:808/hls/2015/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV6
-http://110.72.71.111:808/hls/2015/index.m3u8
+http://110.72.71.182:808/hls/2015/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV6
 http://110.72.76.157:808/hls/2015/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV6
-http://110.72.75.114:808/hls/2015/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV6
-http://110.72.81.210:808/hls/2015/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV6
-http://110.72.81.132:808/hls/2015/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV6
-http://110.72.75.159:808/hls/2015/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV6
-http://110.72.79.100:808/hls/2015/index.m3u8
+http://110.72.71.111:808/hls/2015/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV8
-http://110.72.71.1:808/hls/2017/index.m3u8
+http://110.72.74.107:808/hls/2017/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV8
-http://110.72.76.190:808/hls/2017/index.m3u8
+http://110.72.67.180:808/hls/2017/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV8
-http://110.72.71.111:808/hls/2017/index.m3u8
+http://110.72.71.182:808/hls/2017/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV8
 http://110.72.76.157:808/hls/2017/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV8
-http://110.72.75.114:808/hls/2017/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV8
-http://110.72.81.210:808/hls/2017/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV8
-http://110.72.81.132:808/hls/2017/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV8
-http://110.72.75.159:808/hls/2017/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV8
-http://110.72.79.100:808/hls/2017/index.m3u8
+http://110.72.71.111:808/hls/2017/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV法治
-http://110.72.71.1:808/hls/1028/index.m3u8
+http://110.72.74.107:808/hls/1028/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV法治
-http://110.72.76.190:808/hls/1028/index.m3u8
+http://110.72.67.180:808/hls/1028/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV法治
-http://110.72.71.111:808/hls/1028/index.m3u8
+http://110.72.71.182:808/hls/1028/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV法治
 http://110.72.76.157:808/hls/1028/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV法治
-http://110.72.75.114:808/hls/1028/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV法治
-http://110.72.81.210:808/hls/1028/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV法治
-http://110.72.81.132:808/hls/1028/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV法治
-http://110.72.75.159:808/hls/1028/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV法治
-http://110.72.79.100:808/hls/1028/index.m3u8
+http://110.72.71.111:808/hls/1028/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV野外
-http://110.72.71.1:808/hls/1027/index.m3u8
+http://110.72.74.107:808/hls/1027/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV野外
-http://110.72.76.190:808/hls/1027/index.m3u8
+http://110.72.67.180:808/hls/1027/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV野外
-http://110.72.71.111:808/hls/1027/index.m3u8
+http://110.72.71.182:808/hls/1027/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV野外
 http://110.72.76.157:808/hls/1027/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",IPTV野外
-http://110.72.75.114:808/hls/1027/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV野外
-http://110.72.81.210:808/hls/1027/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV野外
-http://110.72.81.132:808/hls/1027/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV野外
-http://110.72.75.159:808/hls/1027/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",IPTV野外
-http://110.72.79.100:808/hls/1027/index.m3u8
+http://110.72.71.111:808/hls/1027/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方
-http://110.72.71.1:808/hls/1004/index.m3u8
+http://110.72.74.107:808/hls/1004/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方
-http://110.72.76.190:808/hls/1004/index.m3u8
+http://110.72.67.180:808/hls/1004/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方
-http://110.72.71.111:808/hls/1004/index.m3u8
+http://110.72.71.182:808/hls/1004/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方
 http://110.72.76.157:808/hls/1004/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方
-http://110.72.75.114:808/hls/1004/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",东方
-http://110.72.81.210:808/hls/1004/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",东方
-http://110.72.81.132:808/hls/1004/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",东方
-http://110.72.75.159:808/hls/1004/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",东方
-http://110.72.79.100:808/hls/1004/index.m3u8
+http://110.72.71.111:808/hls/1004/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方海外
-http://110.72.71.1:808/hls/69/index.m3u8
+http://110.72.74.107:808/hls/69/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方海外
-http://110.72.76.190:808/hls/69/index.m3u8
+http://110.72.67.180:808/hls/69/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方海外
-http://110.72.71.111:808/hls/69/index.m3u8
+http://110.72.71.182:808/hls/69/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方海外
 http://110.72.76.157:808/hls/69/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",东方海外
-http://110.72.75.114:808/hls/69/index.m3u8
+http://110.72.71.111:808/hls/69/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",东方海外
-http://110.72.81.210:808/hls/69/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",东方海外
-http://110.72.81.132:808/hls/69/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",东方海外
-http://110.72.75.159:808/hls/69/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",东方海外
-http://110.72.79.100:808/hls/69/index.m3u8
+#EXTINF:-1 group-title="IPTV",东方财经
+http://112.46.85.60:8009/hls/63/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国教育1
-http://110.72.71.1:808/hls/129/index.m3u8
+http://110.72.74.107:808/hls/129/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国教育1
-http://110.72.76.190:808/hls/129/index.m3u8
+http://110.72.67.180:808/hls/129/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国教育1
-http://110.72.71.111:808/hls/129/index.m3u8
+http://110.72.71.182:808/hls/129/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国教育1
 http://110.72.76.157:808/hls/129/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国教育1
-http://110.72.75.114:808/hls/129/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国教育1
-http://110.72.81.210:808/hls/129/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国教育1
-http://110.72.81.132:808/hls/129/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国教育1
-http://110.72.75.159:808/hls/129/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国教育1
-http://110.72.79.100:808/hls/129/index.m3u8
+http://110.72.71.111:808/hls/129/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国电影
-http://110.72.71.1:808/hls/61/index.m3u8
+http://110.72.74.107:808/hls/61/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国电影
-http://110.72.76.190:808/hls/61/index.m3u8
+http://110.72.67.180:808/hls/61/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国电影
-http://110.72.71.111:808/hls/61/index.m3u8
+http://110.72.71.182:808/hls/61/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国电影
 http://110.72.76.157:808/hls/61/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国电影
-http://110.72.75.114:808/hls/61/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国电影
-http://110.72.81.210:808/hls/61/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国电影
-http://110.72.81.132:808/hls/61/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国电影
-http://110.72.75.159:808/hls/61/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国电影
-http://110.72.79.100:808/hls/61/index.m3u8
+http://110.72.71.111:808/hls/61/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国电影2
-http://110.72.71.1:808/hls/65/index.m3u8
+http://110.72.74.107:808/hls/65/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国电影2
-http://110.72.76.190:808/hls/65/index.m3u8
+http://110.72.67.180:808/hls/65/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国电影2
-http://110.72.71.111:808/hls/65/index.m3u8
+http://110.72.71.182:808/hls/65/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国电影2
 http://110.72.76.157:808/hls/65/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",中国电影2
-http://110.72.75.114:808/hls/65/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国电影2
-http://110.72.81.210:808/hls/65/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国电影2
-http://110.72.81.132:808/hls/65/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国电影2
-http://110.72.75.159:808/hls/65/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",中国电影2
-http://110.72.79.100:808/hls/65/index.m3u8
+http://110.72.71.111:808/hls/65/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",优漫卡通
-http://110.72.71.1:808/hls/31/index.m3u8
+http://110.72.74.107:808/hls/31/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",优漫卡通
-http://110.72.76.190:808/hls/31/index.m3u8
+http://110.72.67.180:808/hls/31/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",优漫卡通
-http://110.72.71.111:808/hls/31/index.m3u8
+http://110.72.71.182:808/hls/31/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",优漫卡通
 http://110.72.76.157:808/hls/31/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",优漫卡通
-http://175.8.214.163:9002/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/31/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",优漫卡通
-http://110.72.75.114:808/hls/31/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",优漫卡通
-http://110.72.81.210:808/hls/31/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",优漫卡通
-http://110.72.81.132:808/hls/31/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",优漫卡通
-http://110.72.75.159:808/hls/31/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",优漫卡通
-http://110.72.79.100:808/hls/31/index.m3u8
+#EXTINF:-1 group-title="IPTV",全记实
+http://112.46.85.60:8009/hls/75/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰中文
-http://110.72.71.1:808/hls/234575323/index.m3u8
+http://110.72.74.107:808/hls/234575323/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰中文
-http://110.72.76.190:808/hls/234575323/index.m3u8
+http://110.72.67.180:808/hls/234575323/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰中文
-http://110.72.71.111:808/hls/234575323/index.m3u8
+http://110.72.71.182:808/hls/234575323/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰中文
 http://110.72.76.157:808/hls/234575323/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰中文
-http://110.72.75.114:808/hls/234575323/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰中文
-http://110.72.81.210:808/hls/234575323/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰中文
-http://110.72.81.132:808/hls/234575323/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰中文
-http://110.72.75.159:808/hls/234575323/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰中文
-http://110.72.79.100:808/hls/234575323/index.m3u8
+http://110.72.71.111:808/hls/234575323/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰影视
 http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.71.1:808/hls/261263452/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.71.1:808/hls/219429978/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰资讯
 http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.76.190:808/hls/261263452/index.m3u8
+http://110.72.74.107:808/hls/261263452/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.76.190:808/hls/219429978/index.m3u8
+http://110.72.74.107:808/hls/219429978/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.71.111:808/hls/261263452/index.m3u8
+http://110.72.67.180:808/hls/261263452/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.71.111:808/hls/219429978/index.m3u8
+http://110.72.67.180:808/hls/219429978/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",凤凰资讯
+http://110.72.71.182:808/hls/261263452/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",凤凰资讯
+http://110.72.71.182:808/hls/219429978/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰资讯
 http://110.72.76.157:808/hls/261263452/index.m3u8
@@ -2742,88 +2046,43 @@ http://110.72.76.157:808/hls/261263452/index.m3u8
 http://110.72.76.157:808/hls/219429978/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.75.114:808/hls/261263452/index.m3u8
+http://110.72.71.111:808/hls/261263452/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.75.114:808/hls/219429978/index.m3u8
+http://110.72.71.111:808/hls/219429978/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.81.210:808/hls/261263452/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.81.210:808/hls/219429978/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.81.132:808/hls/261263452/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.81.132:808/hls/219429978/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.75.159:808/hls/261263452/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.75.159:808/hls/219429978/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.79.100:808/hls/261263452/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",凤凰资讯
-http://110.72.79.100:808/hls/219429978/index.m3u8
+#EXTINF:-1 group-title="IPTV",动漫秀场
+http://112.46.85.60:8009/hls/68/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京
-http://110.72.71.1:808/hls/1005/index.m3u8
+http://110.72.74.107:808/hls/1005/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京
-http://110.72.76.190:808/hls/1005/index.m3u8
+http://110.72.67.180:808/hls/1005/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京
-http://110.72.71.111:808/hls/1005/index.m3u8
+http://110.72.71.182:808/hls/1005/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京
 http://110.72.76.157:808/hls/1005/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京
-http://110.72.75.114:808/hls/1005/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京
-http://110.72.81.210:808/hls/1005/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京
-http://110.72.81.132:808/hls/1005/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京
-http://110.72.75.159:808/hls/1005/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京
-http://110.72.79.100:808/hls/1005/index.m3u8
+http://110.72.71.111:808/hls/1005/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京国际
-http://110.72.71.1:808/hls/68/index.m3u8
+http://110.72.74.107:808/hls/68/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京国际
-http://110.72.76.190:808/hls/68/index.m3u8
+http://110.72.67.180:808/hls/68/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京国际
-http://110.72.71.111:808/hls/68/index.m3u8
+http://110.72.71.182:808/hls/68/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京国际
 http://110.72.76.157:808/hls/68/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北京国际
-http://110.72.75.114:808/hls/68/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京国际
-http://110.72.81.210:808/hls/68/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京国际
-http://110.72.81.132:808/hls/68/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京国际
-http://110.72.75.159:808/hls/68/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",北京国际
-http://110.72.79.100:808/hls/68/index.m3u8
+http://110.72.71.111:808/hls/68/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",北海新闻综合
 http://221.7.175.154:8445/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2832,1048 +2091,652 @@ http://221.7.175.154:8445/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
 http://221.7.175.154:8445/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",卡酷动漫
-http://110.72.71.1:808/hls/138/index.m3u8
+http://110.72.74.107:808/hls/138/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",卡酷动漫
-http://110.72.76.190:808/hls/138/index.m3u8
+http://110.72.67.180:808/hls/138/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",卡酷动漫
-http://110.72.71.111:808/hls/138/index.m3u8
+http://110.72.71.182:808/hls/138/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",卡酷动漫
 http://110.72.76.157:808/hls/138/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",卡酷动漫
-http://110.72.75.114:808/hls/138/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",卡酷动漫
-http://110.72.81.210:808/hls/138/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",卡酷动漫
-http://110.72.81.132:808/hls/138/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",卡酷动漫
-http://110.72.75.159:808/hls/138/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",卡酷动漫
-http://110.72.79.100:808/hls/138/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",卡酷动画
-http://218.13.170.98:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",卡酷动画
-http://175.8.214.163:9002/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/138/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",卡酷卡通
 http://221.7.175.154:8445/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 
-#EXTINF:-1 group-title="IPTV",卡酷少儿
-http://42.227.91.32:9003/hls/57/index.m3u8
+#EXTINF:-1 group-title="IPTV",嘉佳卡通
+http://112.46.85.60:8009/hls/66/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",嘉嘉卡通
-http://110.72.71.1:808/hls/12/index.m3u8
+http://110.72.74.107:808/hls/12/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",嘉嘉卡通
-http://110.72.76.190:808/hls/12/index.m3u8
+http://110.72.67.180:808/hls/12/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",嘉嘉卡通
-http://110.72.71.111:808/hls/12/index.m3u8
+http://110.72.71.182:808/hls/12/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",嘉嘉卡通
 http://110.72.76.157:808/hls/12/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",嘉嘉卡通
-http://110.72.75.114:808/hls/12/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",嘉嘉卡通
-http://110.72.81.210:808/hls/12/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",嘉嘉卡通
-http://110.72.81.132:808/hls/12/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",嘉嘉卡通
-http://110.72.75.159:808/hls/12/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",嘉嘉卡通
-http://110.72.79.100:808/hls/12/index.m3u8
+http://110.72.71.111:808/hls/12/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",天津
-http://110.72.71.1:808/hls/1009/index.m3u8
+http://110.72.74.107:808/hls/1009/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",天津
-http://110.72.76.190:808/hls/1009/index.m3u8
+http://110.72.67.180:808/hls/1009/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",天津
-http://110.72.71.111:808/hls/1009/index.m3u8
+http://110.72.71.182:808/hls/1009/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",天津
 http://110.72.76.157:808/hls/1009/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",天津
-http://110.72.75.114:808/hls/1009/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",天津
-http://110.72.81.210:808/hls/1009/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",天津
-http://110.72.81.132:808/hls/1009/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",天津
-http://110.72.75.159:808/hls/1009/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",天津
-http://110.72.79.100:808/hls/1009/index.m3u8
+http://110.72.71.111:808/hls/1009/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东
-http://110.72.71.1:808/hls/1011/index.m3u8
+http://110.72.74.107:808/hls/1011/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东
-http://110.72.76.190:808/hls/1011/index.m3u8
+http://110.72.67.180:808/hls/1011/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东
-http://110.72.71.111:808/hls/1011/index.m3u8
+http://110.72.71.182:808/hls/1011/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东
 http://110.72.76.157:808/hls/1011/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东
-http://110.72.75.114:808/hls/1011/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东
-http://110.72.81.210:808/hls/1011/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东
-http://110.72.81.132:808/hls/1011/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东
-http://110.72.75.159:808/hls/1011/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东
-http://110.72.79.100:808/hls/1011/index.m3u8
+http://110.72.71.111:808/hls/1011/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东教育
-http://110.72.71.1:808/hls/36/index.m3u8
+http://110.72.74.107:808/hls/36/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东教育
-http://110.72.76.190:808/hls/36/index.m3u8
+http://110.72.67.180:808/hls/36/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东教育
-http://110.72.71.111:808/hls/36/index.m3u8
+http://110.72.71.182:808/hls/36/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东教育
 http://110.72.76.157:808/hls/36/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",山东教育
-http://110.72.75.114:808/hls/36/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东教育
-http://110.72.81.210:808/hls/36/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东教育
-http://110.72.81.132:808/hls/36/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东教育
-http://110.72.75.159:808/hls/36/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",山东教育
-http://110.72.79.100:808/hls/36/index.m3u8
+http://110.72.71.111:808/hls/36/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",平南综合
-http://110.72.71.1:808/hls/6/index.m3u8
+http://110.72.74.107:808/hls/6/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",平南综合
-http://110.72.76.190:808/hls/6/index.m3u8
+http://110.72.67.180:808/hls/6/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",平南综合
-http://110.72.71.111:808/hls/6/index.m3u8
+http://110.72.71.182:808/hls/6/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",平南综合
 http://110.72.76.157:808/hls/6/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",平南综合
-http://110.72.75.114:808/hls/6/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",平南综合
-http://110.72.81.210:808/hls/6/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",平南综合
-http://110.72.81.132:808/hls/6/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",平南综合
-http://110.72.75.159:808/hls/6/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",平南综合
-http://110.72.79.100:808/hls/6/index.m3u8
+http://110.72.71.111:808/hls/6/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东
-http://110.72.71.1:808/hls/1002/index.m3u8
+http://110.72.74.107:808/hls/1002/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东
-http://110.72.76.190:808/hls/1002/index.m3u8
+http://110.72.67.180:808/hls/1002/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东
-http://110.72.71.111:808/hls/1002/index.m3u8
+http://110.72.71.182:808/hls/1002/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东
 http://110.72.76.157:808/hls/1002/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东
-http://110.72.75.114:808/hls/1002/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东
-http://110.72.81.210:808/hls/1002/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东
-http://110.72.81.132:808/hls/1002/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东
-http://110.72.75.159:808/hls/1002/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东
-http://110.72.79.100:808/hls/1002/index.m3u8
+http://110.72.71.111:808/hls/1002/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东体育
-http://110.72.71.1:808/hls/13/index.m3u8
+http://183.57.248.36:8183/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",广东体育
-http://218.13.170.98:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.74.107:808/hls/13/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东体育
-http://110.72.76.190:808/hls/13/index.m3u8
+http://110.72.67.180:808/hls/13/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东体育
-http://110.72.71.111:808/hls/13/index.m3u8
+http://110.72.71.182:808/hls/13/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东体育
 http://110.72.76.157:808/hls/13/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东体育
-http://110.72.75.114:808/hls/13/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东体育
-http://110.72.81.210:808/hls/13/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东体育
-http://110.72.81.132:808/hls/13/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东体育
-http://110.72.75.159:808/hls/13/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东体育
-http://110.72.79.100:808/hls/13/index.m3u8
+http://110.72.71.111:808/hls/13/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东影视
-http://110.72.71.1:808/hls/59/index.m3u8
+http://183.57.248.36:8183/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",广东影视
-http://110.72.76.190:808/hls/59/index.m3u8
+http://110.72.74.107:808/hls/59/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东影视
-http://110.72.71.111:808/hls/59/index.m3u8
+http://110.72.67.180:808/hls/59/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",广东影视
+http://110.72.71.182:808/hls/59/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东影视
 http://110.72.76.157:808/hls/59/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广东影视
-http://110.72.75.114:808/hls/59/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东影视
-http://110.72.81.210:808/hls/59/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东影视
-http://110.72.81.132:808/hls/59/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东影视
-http://110.72.75.159:808/hls/59/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东影视
-http://110.72.79.100:808/hls/59/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广东珠江
-http://218.13.170.98:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/59/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广告宣传
-http://110.72.71.1:808/hls/10/index.m3u8
+http://110.72.74.107:808/hls/10/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广告宣传
-http://110.72.76.190:808/hls/10/index.m3u8
+http://110.72.67.180:808/hls/10/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广告宣传
-http://110.72.71.111:808/hls/10/index.m3u8
+http://110.72.71.182:808/hls/10/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广告宣传
 http://110.72.76.157:808/hls/10/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广告宣传
-http://110.72.75.114:808/hls/10/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广告宣传
-http://110.72.81.210:808/hls/10/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广告宣传
-http://110.72.81.132:808/hls/10/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广告宣传
-http://110.72.75.159:808/hls/10/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广告宣传
-http://110.72.79.100:808/hls/10/index.m3u8
+http://110.72.71.111:808/hls/10/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西
-http://110.72.71.1:808/hls/1001/index.m3u8
+http://110.72.74.107:808/hls/1001/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西
-http://110.72.76.190:808/hls/1001/index.m3u8
+http://110.72.67.180:808/hls/1001/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西
-http://110.72.71.111:808/hls/1001/index.m3u8
+http://110.72.71.182:808/hls/1001/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西
 http://110.72.76.157:808/hls/1001/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西
-http://110.72.75.114:808/hls/1001/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西
-http://110.72.81.210:808/hls/1001/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西
-http://110.72.81.132:808/hls/1001/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西
-http://110.72.75.159:808/hls/1001/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西
-http://110.72.79.100:808/hls/1001/index.m3u8
+http://110.72.71.111:808/hls/1001/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西公共
-http://110.72.71.1:808/hls/202/index.m3u8
+http://110.72.74.107:808/hls/202/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西公共
-http://110.72.76.190:808/hls/202/index.m3u8
+http://110.72.67.180:808/hls/202/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西公共
-http://110.72.71.111:808/hls/202/index.m3u8
+http://110.72.71.182:808/hls/202/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西公共
 http://110.72.76.157:808/hls/202/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西公共
-http://110.72.75.114:808/hls/202/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西公共
-http://110.72.81.210:808/hls/202/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西公共
-http://110.72.81.132:808/hls/202/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西公共
-http://110.72.75.159:808/hls/202/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西公共
-http://110.72.79.100:808/hls/202/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西影视
-http://110.72.71.1:808/hls/201/index.m3u8
+http://110.72.71.111:808/hls/202/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西影视
 http://221.7.175.154:8445/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",广西影视
-http://110.72.76.190:808/hls/201/index.m3u8
+http://110.72.74.107:808/hls/201/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西影视
-http://110.72.71.111:808/hls/201/index.m3u8
+http://110.72.67.180:808/hls/201/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",广西影视
+http://110.72.71.182:808/hls/201/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西影视
 http://110.72.76.157:808/hls/201/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西影视
-http://110.72.75.114:808/hls/201/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西影视
-http://110.72.81.210:808/hls/201/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西影视
-http://110.72.81.132:808/hls/201/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西影视
-http://110.72.75.159:808/hls/201/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西影视
-http://110.72.79.100:808/hls/201/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西新闻
-http://110.72.71.1:808/hls/206/index.m3u8
+http://110.72.71.111:808/hls/201/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西新闻
 http://221.7.175.154:8445/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",广西新闻
-http://110.72.76.190:808/hls/206/index.m3u8
+http://110.72.74.107:808/hls/206/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西新闻
-http://110.72.71.111:808/hls/206/index.m3u8
+http://110.72.67.180:808/hls/206/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",广西新闻
+http://110.72.71.182:808/hls/206/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西新闻
 http://110.72.76.157:808/hls/206/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西新闻
-http://110.72.75.114:808/hls/206/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西新闻
-http://110.72.81.210:808/hls/206/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西新闻
-http://110.72.81.132:808/hls/206/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西新闻
-http://110.72.75.159:808/hls/206/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西新闻
-http://110.72.79.100:808/hls/206/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西综艺
-http://110.72.71.1:808/hls/334/index.m3u8
+http://110.72.71.111:808/hls/206/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西综艺
 http://221.7.175.154:8445/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",广西综艺
-http://110.72.76.190:808/hls/334/index.m3u8
+http://110.72.74.107:808/hls/334/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西综艺
-http://110.72.71.111:808/hls/334/index.m3u8
+http://110.72.67.180:808/hls/334/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",广西综艺
+http://110.72.71.182:808/hls/334/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西综艺
 http://110.72.76.157:808/hls/334/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西综艺
-http://110.72.75.114:808/hls/334/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西综艺
-http://110.72.81.210:808/hls/334/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西综艺
-http://110.72.81.132:808/hls/334/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西综艺
-http://110.72.75.159:808/hls/334/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西综艺
-http://110.72.79.100:808/hls/334/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西都市
-http://110.72.71.1:808/hls/204/index.m3u8
+http://110.72.71.111:808/hls/334/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西都市
 http://221.7.175.154:8445/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",广西都市
-http://110.72.76.190:808/hls/204/index.m3u8
+http://110.72.74.107:808/hls/204/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西都市
-http://110.72.71.111:808/hls/204/index.m3u8
+http://110.72.67.180:808/hls/204/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",广西都市
+http://110.72.71.182:808/hls/204/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西都市
 http://110.72.76.157:808/hls/204/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",广西都市
-http://110.72.75.114:808/hls/204/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西都市
-http://110.72.81.210:808/hls/204/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西都市
-http://110.72.81.132:808/hls/204/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西都市
-http://110.72.75.159:808/hls/204/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",广西都市
-http://110.72.79.100:808/hls/204/index.m3u8
+http://110.72.71.111:808/hls/204/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",强盛城市海岸
 http://221.7.175.154:8445/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
 
-#EXTINF:-1 group-title="IPTV",江苏
-http://110.72.71.1:808/hls/1007/index.m3u8
+#EXTINF:-1 group-title="IPTV",欢笑剧场
+http://112.46.85.60:8009/hls/78/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江苏
-http://110.72.76.190:808/hls/1007/index.m3u8
+http://110.72.74.107:808/hls/1007/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江苏
-http://110.72.71.111:808/hls/1007/index.m3u8
+http://110.72.67.180:808/hls/1007/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",江苏
+http://110.72.71.182:808/hls/1007/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江苏
 http://110.72.76.157:808/hls/1007/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",江苏
-http://110.72.75.114:808/hls/1007/index.m3u8
+http://110.72.71.111:808/hls/1007/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",江苏
-http://110.72.81.210:808/hls/1007/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江苏
-http://110.72.81.132:808/hls/1007/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江苏
-http://110.72.75.159:808/hls/1007/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",江苏
-http://110.72.79.100:808/hls/1007/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河南文物宝库
-http://42.227.91.32:9003/hls/26/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河南新农村
-http://42.227.91.32:9003/hls/24/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河南新闻
-http://42.227.91.32:9003/hls/22/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河南法治
-http://42.227.91.32:9003/hls/20/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",河南都市
-http://42.227.91.32:9003/hls/18/index.m3u8
+#EXTINF:-1 group-title="IPTV",法制天地
+http://112.46.85.60:8009/hls/76/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",法治天地
-http://110.72.71.1:808/hls/207/index.m3u8
+http://110.72.74.107:808/hls/207/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",法治天地
-http://110.72.76.190:808/hls/207/index.m3u8
+http://110.72.67.180:808/hls/207/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",法治天地
-http://110.72.71.111:808/hls/207/index.m3u8
+http://110.72.71.182:808/hls/207/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",法治天地
 http://110.72.76.157:808/hls/207/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",法治天地
-http://110.72.75.114:808/hls/207/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",法治天地
-http://110.72.81.210:808/hls/207/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",法治天地
-http://110.72.81.132:808/hls/207/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",法治天地
-http://110.72.75.159:808/hls/207/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",法治天地
-http://110.72.79.100:808/hls/207/index.m3u8
+http://110.72.71.111:808/hls/207/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",测试TVBJ
-http://110.72.71.1:808/hls/58/index.m3u8
+http://110.72.74.107:808/hls/58/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",测试TVBJ
-http://110.72.76.190:808/hls/58/index.m3u8
+http://110.72.67.180:808/hls/58/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",测试TVBJ
-http://110.72.71.111:808/hls/58/index.m3u8
+http://110.72.71.182:808/hls/58/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",测试TVBJ
 http://110.72.76.157:808/hls/58/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",测试TVBJ
-http://110.72.75.114:808/hls/58/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",测试TVBJ
-http://110.72.81.210:808/hls/58/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",测试TVBJ
-http://110.72.81.132:808/hls/58/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",测试TVBJ
-http://110.72.75.159:808/hls/58/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",测试TVBJ
-http://110.72.79.100:808/hls/58/index.m3u8
+http://110.72.71.111:808/hls/58/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",测试TVB剧集体彩
-http://110.72.71.1:808/hls/57/index.m3u8
+http://110.72.74.107:808/hls/57/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",测试TVB剧集体彩
-http://110.72.76.190:808/hls/57/index.m3u8
+http://110.72.67.180:808/hls/57/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",测试TVB剧集体彩
-http://110.72.71.111:808/hls/57/index.m3u8
+http://110.72.71.182:808/hls/57/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",测试TVB剧集体彩
 http://110.72.76.157:808/hls/57/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",测试TVB剧集体彩
-http://110.72.75.114:808/hls/57/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",测试TVB剧集体彩
-http://110.72.81.210:808/hls/57/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",测试TVB剧集体彩
-http://110.72.81.132:808/hls/57/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",测试TVB剧集体彩
-http://110.72.75.159:808/hls/57/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",测试TVB剧集体彩
-http://110.72.79.100:808/hls/57/index.m3u8
+http://110.72.71.111:808/hls/57/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",浙江
-http://110.72.71.1:808/hls/1006/index.m3u8
+http://110.72.74.107:808/hls/1006/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",浙江
-http://110.72.76.190:808/hls/1006/index.m3u8
+http://110.72.67.180:808/hls/1006/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",浙江
-http://110.72.71.111:808/hls/1006/index.m3u8
+http://110.72.71.182:808/hls/1006/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",浙江
 http://110.72.76.157:808/hls/1006/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",浙江
-http://110.72.75.114:808/hls/1006/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",浙江
-http://110.72.81.210:808/hls/1006/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",浙江
-http://110.72.81.132:808/hls/1006/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",浙江
-http://110.72.75.159:808/hls/1006/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",浙江
-http://110.72.79.100:808/hls/1006/index.m3u8
+http://110.72.71.111:808/hls/1006/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",深圳
-http://110.72.71.1:808/hls/1008/index.m3u8
+http://110.72.74.107:808/hls/1008/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",深圳
-http://110.72.76.190:808/hls/1008/index.m3u8
+http://110.72.67.180:808/hls/1008/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",深圳
-http://110.72.71.111:808/hls/1008/index.m3u8
+http://110.72.71.182:808/hls/1008/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",深圳
 http://110.72.76.157:808/hls/1008/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",深圳
-http://110.72.75.114:808/hls/1008/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳
-http://110.72.81.210:808/hls/1008/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳
-http://110.72.81.132:808/hls/1008/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳
-http://110.72.75.159:808/hls/1008/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",深圳
-http://110.72.79.100:808/hls/1008/index.m3u8
+http://110.72.71.111:808/hls/1008/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",游戏风云
-http://110.72.71.1:808/hls/215/index.m3u8
+http://110.72.74.107:808/hls/215/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",游戏风云
-http://110.72.76.190:808/hls/215/index.m3u8
+http://110.72.67.180:808/hls/215/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",游戏风云
-http://110.72.71.111:808/hls/215/index.m3u8
+http://112.46.85.60:8009/hls/77/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",游戏风云
+http://110.72.71.182:808/hls/215/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",游戏风云
 http://110.72.76.157:808/hls/215/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",游戏风云
-http://110.72.75.114:808/hls/215/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",游戏风云
-http://110.72.81.210:808/hls/215/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",游戏风云
-http://110.72.81.132:808/hls/215/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",游戏风云
-http://110.72.75.159:808/hls/215/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",游戏风云
-http://110.72.79.100:808/hls/215/index.m3u8
+http://110.72.71.111:808/hls/215/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖北
-http://110.72.71.1:808/hls/1010/index.m3u8
+http://110.72.74.107:808/hls/1010/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖北
-http://110.72.76.190:808/hls/1010/index.m3u8
+http://110.72.67.180:808/hls/1010/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖北
-http://110.72.71.111:808/hls/1010/index.m3u8
+http://110.72.71.182:808/hls/1010/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖北
 http://110.72.76.157:808/hls/1010/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖北
-http://110.72.75.114:808/hls/1010/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖北
-http://110.72.81.210:808/hls/1010/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖北
-http://110.72.81.132:808/hls/1010/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖北
-http://110.72.75.159:808/hls/1010/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖北
-http://110.72.79.100:808/hls/1010/index.m3u8
+http://110.72.71.111:808/hls/1010/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖南
-http://110.72.71.1:808/hls/1003/index.m3u8
+http://110.72.74.107:808/hls/1003/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖南
-http://110.72.76.190:808/hls/1003/index.m3u8
+http://110.72.67.180:808/hls/1003/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖南
-http://110.72.71.111:808/hls/1003/index.m3u8
+http://110.72.71.182:808/hls/1003/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖南
 http://110.72.76.157:808/hls/1003/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",湖南
-http://110.72.75.114:808/hls/1003/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖南
-http://110.72.81.210:808/hls/1003/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖南
-http://110.72.81.132:808/hls/1003/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖南
-http://110.72.75.159:808/hls/1003/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖南
-http://110.72.79.100:808/hls/1003/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",湖南国际
-http://175.8.214.163:9002/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",湖南娱乐
-http://175.8.214.163:9002/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",湖南电影
-http://175.8.214.163:9002/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",湖南都市
-http://175.8.214.163:9002/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
-
-#EXTINF:-1 group-title="IPTV",湖南金鹰卡通
-http://175.8.214.163:9002/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+http://110.72.71.111:808/hls/1003/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",炫动卡通
-http://110.72.71.1:808/hls/28/index.m3u8
+http://110.72.74.107:808/hls/28/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",炫动卡通
-http://110.72.76.190:808/hls/28/index.m3u8
+http://110.72.67.180:808/hls/28/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",炫动卡通
-http://110.72.71.111:808/hls/28/index.m3u8
+http://110.72.71.182:808/hls/28/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",炫动卡通
 http://110.72.76.157:808/hls/28/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",炫动卡通
-http://110.72.75.114:808/hls/28/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",炫动卡通
-http://110.72.81.210:808/hls/28/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",炫动卡通
-http://110.72.81.132:808/hls/28/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",炫动卡通
-http://110.72.75.159:808/hls/28/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",炫动卡通
-http://110.72.79.100:808/hls/28/index.m3u8
+http://110.72.71.111:808/hls/28/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",热播剧场
-http://110.72.71.1:808/hls/220/index.m3u8
+http://110.72.74.107:808/hls/220/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",热播剧场
-http://110.72.76.190:808/hls/220/index.m3u8
+http://110.72.67.180:808/hls/220/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",热播剧场
-http://110.72.71.111:808/hls/220/index.m3u8
+http://110.72.71.182:808/hls/220/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",热播剧场
 http://110.72.76.157:808/hls/220/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",热播剧场
-http://110.72.75.114:808/hls/220/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",热播剧场
-http://110.72.81.210:808/hls/220/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",热播剧场
-http://110.72.81.132:808/hls/220/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",热播剧场
-http://110.72.75.159:808/hls/220/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",热播剧场
-http://110.72.79.100:808/hls/220/index.m3u8
+http://110.72.71.111:808/hls/220/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",珠江台
-http://110.72.71.1:808/hls/24/index.m3u8
+http://110.72.74.107:808/hls/24/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",珠江台
-http://110.72.76.190:808/hls/24/index.m3u8
+http://110.72.67.180:808/hls/24/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",珠江台
-http://110.72.71.111:808/hls/24/index.m3u8
+http://110.72.71.182:808/hls/24/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",珠江台
 http://110.72.76.157:808/hls/24/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",珠江台
-http://110.72.75.114:808/hls/24/index.m3u8
+http://110.72.71.111:808/hls/24/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",珠江台
-http://110.72.81.210:808/hls/24/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",珠江台
-http://110.72.81.132:808/hls/24/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",珠江台
-http://110.72.75.159:808/hls/24/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",珠江台
-http://110.72.79.100:808/hls/24/index.m3u8
+#EXTINF:-1 group-title="IPTV",生活时尚
+http://112.46.85.60:8009/hls/71/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",相声小品
-http://110.72.71.1:808/hls/1025/index.m3u8
+http://110.72.74.107:808/hls/1025/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",相声小品
-http://110.72.76.190:808/hls/1025/index.m3u8
+http://110.72.67.180:808/hls/1025/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",相声小品
-http://110.72.71.111:808/hls/1025/index.m3u8
+http://110.72.71.182:808/hls/1025/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",相声小品
 http://110.72.76.157:808/hls/1025/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",相声小品
-http://110.72.75.114:808/hls/1025/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",相声小品
-http://110.72.81.210:808/hls/1025/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",相声小品
-http://110.72.81.132:808/hls/1025/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",相声小品
-http://110.72.75.159:808/hls/1025/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",相声小品
-http://110.72.79.100:808/hls/1025/index.m3u8
+http://110.72.71.111:808/hls/1025/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",碟战剧场
-http://110.72.71.1:808/hls/1024/index.m3u8
+http://110.72.74.107:808/hls/1024/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",碟战剧场
-http://110.72.76.190:808/hls/1024/index.m3u8
+http://110.72.67.180:808/hls/1024/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",碟战剧场
-http://110.72.71.111:808/hls/1024/index.m3u8
+http://110.72.71.182:808/hls/1024/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",碟战剧场
 http://110.72.76.157:808/hls/1024/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",碟战剧场
-http://110.72.75.114:808/hls/1024/index.m3u8
+http://110.72.71.111:808/hls/1024/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",碟战剧场
-http://110.72.81.210:808/hls/1024/index.m3u8
+#EXTINF:-1 group-title="IPTV",福建乡村振兴
+http://118.122.144.115:8888/newlive/live/hls/21/live.m3u8
 
-#EXTINF:-1 group-title="IPTV",碟战剧场
-http://110.72.81.132:808/hls/1024/index.m3u8
+#EXTINF:-1 group-title="IPTV",福建少儿
+http://118.122.144.115:8888/newlive/live/hls/26/live.m3u8
 
-#EXTINF:-1 group-title="IPTV",碟战剧场
-http://110.72.75.159:808/hls/1024/index.m3u8
+#EXTINF:-1 group-title="IPTV",福建新闻
+http://118.122.144.115:8888/newlive/live/hls/22/live.m3u8
 
-#EXTINF:-1 group-title="IPTV",碟战剧场
-http://110.72.79.100:808/hls/1024/index.m3u8
+#EXTINF:-1 group-title="IPTV",福建旅游
+http://118.122.144.115:8888/newlive/live/hls/24/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",福建电视剧
+http://118.122.144.115:8888/newlive/live/hls/23/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",福建经济生活
+http://118.122.144.115:8888/newlive/live/hls/25/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",福建综合
+http://118.122.144.115:8888/newlive/live/hls/19/live.m3u8
+
+#EXTINF:-1 group-title="IPTV",篮球
+http://112.46.85.60:8009/hls/64/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",精彩三秦
+http://112.46.85.60:8009/hls/26/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",经典电影
-http://110.72.71.1:808/hls/220/index.m3u8
+http://110.72.74.107:808/hls/220/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",经典电影
-http://42.227.91.32:9003/hls/101/index.m3u8
+http://110.72.67.180:808/hls/220/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",经典电影
-http://110.72.76.190:808/hls/220/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",经典电影
-http://110.72.71.111:808/hls/220/index.m3u8
+http://110.72.71.182:808/hls/220/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",经典电影
 http://110.72.76.157:808/hls/220/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",经典电影
-http://110.72.75.114:808/hls/220/index.m3u8
+http://110.72.71.111:808/hls/220/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",经典电影
-http://110.72.81.210:808/hls/220/index.m3u8
+#EXTINF:-1 group-title="IPTV",西安一套
+http://112.46.85.60:8009/hls/28/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",经典电影
-http://110.72.81.132:808/hls/220/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",经典电影
-http://110.72.75.159:808/hls/220/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",经典电影
-http://110.72.79.100:808/hls/220/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",经济科教
-http://218.13.170.98:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="IPTV",西安二套
+http://112.46.85.60:8009/hls/29/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",贵港新闻综合
-http://110.72.71.1:808/hls/7/index.m3u8
+http://110.72.74.107:808/hls/7/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",贵港新闻综合
-http://110.72.76.190:808/hls/7/index.m3u8
+http://110.72.67.180:808/hls/7/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",贵港新闻综合
-http://110.72.71.111:808/hls/7/index.m3u8
+http://110.72.71.182:808/hls/7/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",贵港新闻综合
 http://110.72.76.157:808/hls/7/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",贵港新闻综合
-http://110.72.75.114:808/hls/7/index.m3u8
+http://110.72.71.111:808/hls/7/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",贵港新闻综合
-http://110.72.81.210:808/hls/7/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",贵港新闻综合
-http://110.72.81.132:808/hls/7/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",贵港新闻综合
-http://110.72.75.159:808/hls/7/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",贵港新闻综合
-http://110.72.79.100:808/hls/7/index.m3u8
+#EXTINF:-1 group-title="IPTV",都市剧场
+http://112.46.85.60:8009/hls/72/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",金色
-http://110.72.71.1:808/hls/1021/index.m3u8
+http://110.72.74.107:808/hls/1021/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",金色
-http://110.72.76.190:808/hls/1021/index.m3u8
+http://110.72.67.180:808/hls/1021/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",金色
-http://110.72.71.111:808/hls/1021/index.m3u8
+http://110.72.71.182:808/hls/1021/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",金色
 http://110.72.76.157:808/hls/1021/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",金色
-http://110.72.75.114:808/hls/1021/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",金色
-http://110.72.81.210:808/hls/1021/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",金色
-http://110.72.81.132:808/hls/1021/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",金色
-http://110.72.75.159:808/hls/1021/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",金色
-http://110.72.79.100:808/hls/1021/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",金鹰卡通
-http://110.72.71.1:808/hls/26/index.m3u8
+http://110.72.71.111:808/hls/1021/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",金鹰卡通
 http://221.7.175.154:8445/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",金鹰卡通
-http://42.227.91.32:9003/hls/58/index.m3u8
+http://183.57.248.36:8183/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",金鹰卡通
-http://110.72.76.190:808/hls/26/index.m3u8
+http://110.72.74.107:808/hls/26/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",金鹰卡通
-http://110.72.71.111:808/hls/26/index.m3u8
+http://110.72.67.180:808/hls/26/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",金鹰卡通
+http://112.46.85.60:8009/hls/67/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",金鹰卡通
+http://110.72.71.182:808/hls/26/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",金鹰卡通
 http://110.72.76.157:808/hls/26/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",金鹰卡通
-http://110.72.75.114:808/hls/26/index.m3u8
+http://110.72.71.111:808/hls/26/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",金鹰卡通
-http://110.72.81.210:808/hls/26/index.m3u8
+#EXTINF:-1 group-title="IPTV",陕西一套
+http://112.46.85.60:8009/hls/18/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",金鹰卡通
-http://110.72.81.132:808/hls/26/index.m3u8
+#EXTINF:-1 group-title="IPTV",陕西七套
+http://112.46.85.60:8009/hls/24/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",金鹰卡通
-http://110.72.75.159:808/hls/26/index.m3u8
+#EXTINF:-1 group-title="IPTV",陕西三套
+http://112.46.85.60:8009/hls/20/index.m3u8
 
-#EXTINF:-1 group-title="IPTV",金鹰卡通
-http://110.72.79.100:808/hls/26/index.m3u8
+#EXTINF:-1 group-title="IPTV",陕西二套
+http://112.46.85.60:8009/hls/19/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",陕西五套
+http://112.46.85.60:8009/hls/22/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",陕西八套
+http://112.46.85.60:8009/hls/62/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",陕西六套
+http://112.46.85.60:8009/hls/23/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",陕西四套
+http://112.46.85.60:8009/hls/21/index.m3u8
+
+#EXTINF:-1 group-title="IPTV",风云足球
+http://183.57.248.36:8183/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="IPTV",香港音乐
-http://110.72.71.1:808/hls/229291699/index.m3u8
+http://110.72.74.107:808/hls/229291699/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",香港音乐
-http://110.72.76.190:808/hls/229291699/index.m3u8
+http://110.72.67.180:808/hls/229291699/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",香港音乐
-http://110.72.71.111:808/hls/229291699/index.m3u8
+http://110.72.71.182:808/hls/229291699/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",香港音乐
 http://110.72.76.157:808/hls/229291699/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",香港音乐
-http://110.72.75.114:808/hls/229291699/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",香港音乐
-http://110.72.81.210:808/hls/229291699/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",香港音乐
-http://110.72.81.132:808/hls/229291699/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",香港音乐
-http://110.72.75.159:808/hls/229291699/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",香港音乐
-http://110.72.79.100:808/hls/229291699/index.m3u8
+http://110.72.71.111:808/hls/229291699/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",魅力时尚
-http://110.72.71.1:808/hls/219/index.m3u8
+http://110.72.74.107:808/hls/219/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",魅力时尚
-http://110.72.76.190:808/hls/219/index.m3u8
+http://110.72.67.180:808/hls/219/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",魅力时尚
-http://110.72.71.111:808/hls/219/index.m3u8
+http://110.72.71.182:808/hls/219/index.m3u8
 
 #EXTINF:-1 group-title="IPTV",魅力时尚
 http://110.72.76.157:808/hls/219/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",魅力时尚
-http://110.72.75.114:808/hls/219/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",魅力时尚
-http://110.72.81.210:808/hls/219/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",魅力时尚
-http://110.72.81.132:808/hls/219/index.m3u8
-
-#EXTINF:-1 group-title="IPTV",魅力时尚
-http://110.72.75.159:808/hls/219/index.m3u8
 
 
 
@@ -4156,7 +3019,7 @@ https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
 http://8.137.162.154:5009/proxy/qingdao-5.m3u8
 #EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://8.137.162.154:5009/logo-cache/85bde19fc110ec138a4a.png?v=1796343690885&from=source" catchup="none" group-title="教育",天津教育
 http://8.137.162.154:5009/proxy/tianjin-education.m3u8
-#EXTINF:-1 tvg-id="[超清] 哔哩哔哩英雄联盟赛事 · 【预告】8号17点WRB vs PIG" tvg-name="[超清] 哔哩哔哩英雄联盟赛事 · 【预告】8号17点WRB vs PIG" tvg-logo="http://8.137.162.154:5009/logo-cache/a2d4506b24babe461919.jpg?v=1796343690885&from=source" catchup="none" group-title="B站",[超清] 哔哩哔哩英雄联盟赛事 · 【预告】8号17点WRB vs PIG
+#EXTINF:-1 tvg-id="[超清] 哔哩哔哩英雄联盟赛事 · 【预告】9号17点OIG vs WEG" tvg-name="[超清] 哔哩哔哩英雄联盟赛事 · 【预告】9号17点OIG vs WEG" tvg-logo="http://8.137.162.154:5009/logo-cache/a2d4506b24babe461919.jpg?v=1796343690885&from=source" catchup="none" group-title="B站",[超清] 哔哩哔哩英雄联盟赛事 · 【预告】9号17点OIG vs WEG
 http://8.137.162.154:5009/relay/bili-7734200.m3u8
 #EXTINF:-1 tvg-id="英雄联盟4K赛事 · 未开播" tvg-name="英雄联盟4K赛事 · 未开播" tvg-logo="http://8.137.162.154:5009/logo-cache/ef39387d3a7df02c7e6a.jpg?v=1796343690885&from=source" catchup="none" group-title="B站",英雄联盟4K赛事 · 未开播
 http://8.137.162.154:5009/relay/bili-13242941.m3u8
@@ -4294,8 +3157,6 @@ http://8.137.162.154:5009/proxy/dalian-7.m3u8
 http://8.137.162.154:5009/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="http://8.137.162.154:5009/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1796343690885&from=source" catchup="none" group-title="辽宁",大连文体
 http://8.137.162.154:5009/proxy/dalian-9.m3u8
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="http://8.137.162.154:5009/logo-cache/71642ce229b22ecf589b.jpg?v=1795473827093&from=source" catchup="none" group-title="辽宁",辽宁卫视
-http://8.137.162.154:5009/proxy/liaoning-c077b260424404846285cba1e1759280.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://8.137.162.154:5009/logo-cache/a0e4c07403eccc043c01.jpg?v=1796343690885&from=source" catchup="none" group-title="辽宁",辽宁影视剧
 http://8.137.162.154:5009/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://8.137.162.154:5009/logo-cache/d20982fa32498971bf7f.jpg?v=1796343690885&from=source" catchup="none" group-title="辽宁",家庭理财
@@ -4344,8 +3205,6 @@ http://8.137.162.154:5009/relay/gdtv-94.m3u8
 http://8.137.162.154:5009/relay/gdtv-99.m3u8
 #EXTINF:-1 tvg-id="GRTN生活" tvg-name="GRTN生活" tvg-logo="http://8.137.162.154:5009/logo-cache/f86f4f256d872f9ac63c.png?v=1796343690885&from=source" catchup="none" group-title="广东",GRTN生活
 http://8.137.162.154:5009/relay/gdtv-102.m3u8
-#EXTINF:-1 tvg-id="广东体育 · “蓝天砺翼” 第十六届中国国际航空航天博览会特别融媒直播" tvg-name="广东体育 · “蓝天砺翼” 第十六届中国国际航空航天博览会特别融媒直播" tvg-logo="" catchup="none" group-title="广东",广东体育 · “蓝天砺翼” 第十六届中国国际航空航天博览会特别融媒直播
-http://8.137.162.154:5009/relay/gdsport-event-121204.m3u8
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="http://8.137.162.154:5009/logo-cache/ef7e8b64838397475411.jpg?v=1796343690885&from=source" catchup="none" group-title="广东",广州综合
 http://8.137.162.154:5009/gztv-3001
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="http://8.137.162.154:5009/logo-cache/f10617a14c013d815e05.jpg?v=1796343690885&from=source" catchup="none" group-title="广东",广州新闻
@@ -4421,21 +3280,21 @@ http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="http://8.137.162.154:5009/logo-cache/b0a740ca9074581f516e.jpg?v=1796343690885&from=source" catchup="none" group-title="福建",福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-id="漳州新闻综合" tvg-name="漳州新闻综合" tvg-logo="http://8.137.162.154:5009/logo-cache/c5f7042f9511c48bf09c.jpg?v=1796343690885&from=source" catchup="none" group-title="福建",漳州新闻综合
-https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=3f646b841796707977
+https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=6a9e38451796773677
 #EXTINF:-1 tvg-id="三明综合" tvg-name="三明综合" tvg-logo="http://8.137.162.154:5009/logo-cache/f2cbaf10f364852c4fbc.jpg?v=1796343690885&from=source" catchup="none" group-title="福建",三明综合
-https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=f55d67d11796707977
+https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=8aa84d901796773677
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="http://8.137.162.154:5009/logo-cache/5d28759b9d15461e5330.jpg?v=1796343690885&from=source" catchup="none" group-title="福建",泉州新闻综合
-https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=a398ca681796707977
+https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=2c50f5311796773677
 #EXTINF:-1 tvg-id="南平综合" tvg-name="南平综合" tvg-logo="http://8.137.162.154:5009/logo-cache/963a3a386481159c03d9.png?v=1796343690885&from=source" catchup="none" group-title="福建",南平综合
-https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=b648dcc51796707977
+https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=1ba651fa1796773677
 #EXTINF:-1 tvg-id="龙岩综合" tvg-name="龙岩综合" tvg-logo="http://8.137.162.154:5009/logo-cache/e6ce208cbee0695d8ce8.jpg?v=1796343690885&from=source" catchup="none" group-title="福建",龙岩综合
-https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=3e7bef6f1796707977
+https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=0832b72d1796773677
 #EXTINF:-1 tvg-id="莆田新闻综合" tvg-name="莆田新闻综合" tvg-logo="http://8.137.162.154:5009/logo-cache/14367d692af06b1d9e12.jpg?v=1796343690885&from=source" catchup="none" group-title="福建",莆田新闻综合
-https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=4b45f8a71796707977
+https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=91451b981796773677
 #EXTINF:-1 tvg-id="平潭综合" tvg-name="平潭综合" tvg-logo="http://8.137.162.154:5009/logo-cache/11c2f38ecec0146bed38.jpg?v=1796343690885&from=source" catchup="none" group-title="福建",平潭综合
-https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=3da51dbe1796707977
+https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=bd2fa8051796773677
 #EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="http://8.137.162.154:5009/logo-cache/72ea501ea3fa7786cf79.jpg?v=1796343690885&from=source" catchup="none" group-title="福建",宁德新闻综合
-https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=e2ee61611796707977
+https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=e603bb7b1796773677
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="http://8.137.162.154:5009/logo-cache/33f3595e54bb29198114.jpg?v=1796343690885&from=source" catchup="none" group-title="福建",泉州新闻综合
 http://8.137.162.154:5009/proxy/quanzhou-news-tv.m3u8
 #EXTINF:-1 tvg-id="泉州闽南语" tvg-name="泉州闽南语" tvg-logo="http://8.137.162.154:5009/logo-cache/9f643d30362fbf92ae55.jpg?v=1796343690885&from=source" catchup="none" group-title="福建",泉州闽南语
@@ -4942,15 +3801,15 @@ http://211.72.174.95:8112/0.ts
 rtmp://f13h.mine.nu/sat/tv771
 #EXTINF:-1 tvg-id="纬来育乐" tvg-name="纬来育乐" tvg-logo="http://8.137.162.154:5009/logo-cache/5aa3eba74ee0dff29a3b.png?v=1796573406306&from=source" catchup="none" group-title="台湾",纬来育乐
 rtmp://f13h.mine.nu/sat/tv701
-#EXTINF:-1 tvg-id="【预告】17点WRB vs PIG 解说主持杯" tvg-name="【预告】17点WRB vs PIG 解说主持杯" tvg-logo="http://8.137.162.154:5009/logo-cache/45769a541e7cf3d7c8bd.jpg?v=1796343690885&from=source" catchup="none" group-title="虎牙",【预告】17点WRB vs PIG 解说主持杯
+#EXTINF:-1 tvg-id="【预告】17点OIG vs WEG解说主持杯" tvg-name="【预告】17点OIG vs WEG解说主持杯" tvg-logo="http://8.137.162.154:5009/logo-cache/45769a541e7cf3d7c8bd.jpg?v=1796343690885&from=source" catchup="none" group-title="虎牙",【预告】17点OIG vs WEG解说主持杯
 http://8.137.162.154:5009/relay/huya-660000.m3u8
-#EXTINF:-1 tvg-id="【周星星】星爷经典不间断" tvg-name="【周星星】星爷经典不间断" tvg-logo="https://live-cover.msstatic.com/huyalive/1394575534-1394575534-5989656310331736064-2789274524-10057-A-0-1/20261208123417.jpg" catchup="none" group-title="虎牙",【周星星】星爷经典不间断
-http://8.137.162.154:5009/relay/huya-11342412.m3u8
-#EXTINF:-1 tvg-id="铁齿铜ya纪晓岚 经典铁三角组合" tvg-name="铁齿铜ya纪晓岚 经典铁三角组合" tvg-logo="https://live-cover.msstatic.com/huyalive/1394565204-1394565204-5989611943319568384-2789253864-10057-A-0-1/20261208123416.jpg" catchup="none" group-title="虎牙",铁齿铜ya纪晓岚 经典铁三角组合
+#EXTINF:-1 tvg-id="铁齿铜ya纪晓岚 经典铁三角组合" tvg-name="铁齿铜ya纪晓岚 经典铁三角组合" tvg-logo="https://live-cover.msstatic.com/huyalive/1394565204-1394565204-5989611943319568384-2789253864-10057-A-0-1/20261209053517.jpg" catchup="none" group-title="虎牙",铁齿铜ya纪晓岚 经典铁三角组合
 http://8.137.162.154:5009/relay/huya-11342396.m3u8
-#EXTINF:-1 tvg-id="庆yu年2 与范闲再探庙堂江湖" tvg-name="庆yu年2 与范闲再探庙堂江湖" tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199561177177-1199561177177-5434428961511702528-2399122477810-10057-A-0-1/20261208123439.jpg?sign=LAAaDDU/naCcjNf7F1I3tYfCKPlhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjI1NjQ3OSZ0PTE3OTY3MDQ0Nzkmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NTYxMTc3MTc3LTExOTk1NjExNzcxNzctNTQzNDQyODk2MTUxMTcwMjUyOC0yMzk5MTIyNDc3ODEwLTEwMDU3LUEtMC0xLzIwMjYxMjA4MTIzNDM5LmpwZw==" catchup="none" group-title="虎牙",庆yu年2 与范闲再探庙堂江湖
+#EXTINF:-1 tvg-id="【周星星】星爷经典不间断" tvg-name="【周星星】星爷经典不间断" tvg-logo="https://live-cover.msstatic.com/huyalive/1394575534-1394575534-5989656310331736064-2789274524-10057-A-0-1/20261209053517.jpg" catchup="none" group-title="虎牙",【周星星】星爷经典不间断
+http://8.137.162.154:5009/relay/huya-11342412.m3u8
+#EXTINF:-1 tvg-id="庆yu年2 与范闲再探庙堂江湖" tvg-name="庆yu年2 与范闲再探庙堂江湖" tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199561177177-1199561177177-5434428961511702528-2399122477810-10057-A-0-1/20261209053511.jpg?sign=202FINm/SmKrgt1DEkpxIWwZQJhhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjMxNzcxMSZ0PTE3OTY3NjU3MTEmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NTYxMTc3MTc3LTExOTk1NjExNzcxNzctNTQzNDQyODk2MTUxMTcwMjUyOC0yMzk5MTIyNDc3ODEwLTEwMDU3LUEtMC0xLzIwMjYxMjA5MDUzNTExLmpwZw==" catchup="none" group-title="虎牙",庆yu年2 与范闲再探庙堂江湖
 http://8.137.162.154:5009/relay/huya-23740156.m3u8
-#EXTINF:-1 tvg-id="新水浒传·在下正是西公子！" tvg-name="新水浒传·在下正是西公子！" tvg-logo="https://live-cover.msstatic.com/huyalive/1394565188-1394565188-5989611874600091648-2789253832-10057-A-0-1/20261208123416.jpg" catchup="none" group-title="虎牙",新水浒传·在下正是西公子！
+#EXTINF:-1 tvg-id="新水浒传·在下正是西公子！" tvg-name="新水浒传·在下正是西公子！" tvg-logo="https://live-cover.msstatic.com/huyalive/1394565188-1394565188-5989611874600091648-2789253832-10057-A-0-1/20261209053517.jpg" catchup="none" group-title="虎牙",新水浒传·在下正是西公子！
 http://8.137.162.154:5009/relay/huya-11342384.m3u8
 #EXTINF:-1 tvg-id="Astro AOD" tvg-name="Astro AOD" tvg-logo="http://8.137.162.154:5009/logo-cache/5659b062f9e84438de09.png?v=1796573406306&from=source" catchup="none" group-title="马来西亚",Astro AOD
 https://cdn3.indevs.in/stream/live/aod/
