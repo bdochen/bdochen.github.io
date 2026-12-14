@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>消息推送</title>
+<style>
+  :root {
+    --bg-color: #F5F5F7;        /* Apple 标准浅灰背景 */
+    --panel-bg: #FFFFFF;        /* 卡片纯白 */
+    --text-main: #1D1D1F;       /* 深灰/纯黑 */
+    --text-sub: #86868B;        /* 浅灰色文本 */
+    --input-bg: #F5F5F7;        /* 输入框默认浅灰 */
+    --input-focus-bg: #FFFFFF;
+    --btn-send-bg: rgba(0, 122, 255, 0.08); /* 极淡的系统蓝 */
+    --btn-send-hover: rgba(0, 122, 255, 0.15);
+    --btn-send-text: #007AFF;   /* 系统蓝 */
+    --btn-clear-bg: #F5F5F7;
+    --btn-clear-text: #1D1D1F;
+    --success-color: #34C759;   /* Apple 绿 */
+    --error-color: #FF3B30;     /* Apple 红 */
+    --radius-lg: 20px;
+    --radius-md: 14px;
+  }
+
+  * { 
+    box-sizing: border-box; 
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0; 
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* 更宽的容器 */
+  .app {
+    width: 100%;
+    max-width: 720px; /* 由 540px 放大到 720px */
+    transition: max-width 0.3s ease;
+  }
+
+  header h1 {
+    font-size: 28px;
+    margin: 0 0 28px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    text-align: center;
+    color: var(--text-main);
+  }
+
+  .panel {
+    background: var(--panel-bg);
+    border-radius: var(--radius-lg);
+    padding: 36px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+    transition: box-shadow 0.4s ease, border-color 0.4s ease;
+    border: 1px solid transparent;
+  }
+
+  .panel.flash {
+    border-color: rgba(52, 199, 89, 0.3);
+    box-shadow: 0 0 0 4px rgba(52, 199, 89, 0.1), 0 4px 24px rgba(0, 0, 0, 0.04);
+  }
+
+  label.blk {
+    display: block;
+    font-size: 15px;
+    color: var(--text-sub);
+    font-weight: 500;
+    margin-bottom: 12px;
+  }
+
+  textarea {
+    width: 100%;
+    min-height: 180px;
+    resize: vertical;
+    background: var(--input-bg);
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    color: var(--text-main);
+    padding: 18px;
+    font-size: 16px; /* 保持 16px 防止 iOS 自动放大页面 */
+    line-height: 1.6;
+    outline: none;
+    transition: all 0.2s ease;
+    font-family: inherit;
+  }
+
+  textarea::placeholder {
+    color: #C7C7CC;
+  }
+
+  textarea:focus {
+    background: var(--input-focus-bg);
+    border-color: #007AFF;
+    box-shadow: 0 0 0 4px rgba(0, 122, 255, 0.12);
+  }
+
+  .actions {
+    display: flex;
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  button {
+    border: none;
+    border-radius: var(--radius-md);
+    padding: 16px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-family: inherit;
+    outline: none;
+  }
+
+  button:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  #send {
+    background: var(--btn-send-bg);
+    color: var(--btn-send-text);
+    flex: 1;
+  }
+
+  #send:hover:not(:disabled) {
+    background: var(--btn-send-hover);
+  }
+
+  #clear {
+    background: var(--btn-clear-bg);
+    color: var(--text-sub);
+    padding: 16px 32px;
+  }
+
+  #clear:hover:not(:disabled) {
+    background: #E5E5EA;
+    color: var(--text-main);
+  }
+
+  .status {
+    margin-top: 18px;
+    font-size: 15px;
+    font-weight: 500;
+    min-height: 24px;
+    text-align: center;
+    letter-spacing: -0.2px;
+  }
+
+  @keyframes textFade {
+    0% { opacity: 0; transform: translateY(4px); }
+    10% { opacity: 1; transform: translateY(0); }
+    80% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+
+  .status.ok {
+    color: var(--success-color);
+    animation: textFade 2.5s ease forwards;
+  }
+
+  .status.err {
+    color: var(--error-color);
+  }
+
+  .status.warn {
+    color: #FF9500;
+  }
+
+  /* ---------------- 手机端适配 (屏幕小于 640px) ---------------- */
+  @media (max-width: 640px) {
+    body {
+      padding: 20px 16px;
+      align-items: flex-start; /* 手机端内容多时从上往下排 */
+      padding-top: 40px;
+    }
+    header h1 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+    .panel {
+      padding: 24px 20px; /* 减小手机端的内边距，让输入框更宽 */
+    }
+    textarea {
+      min-height: 140px;
+      padding: 16px;
+    }
+    .actions {
+      gap: 12px;
+      margin-top: 20px;
+    }
+    button {
+      padding: 14px 20px;
+    }
+    #clear {
+      padding: 14px 24px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>消息推送</h1>
+  </header>
+
+  <div class="panel" id="panel">
+    <label class="blk" for="msg">内容</label>
+    <textarea id="msg" placeholder="输入要推送的文本内容…"></textarea>
+
+    <div class="actions">
+      <button id="send">发送</button>
+      <button id="clear">清空</button>
+    </div>
+
+    <div id="status" class="status"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Webhook 封装（URL-safe Base64 + 62 字母表移位） ---------- */
+  var _cipher = 'rYiHtYdNcFQEvnWDrjMKqn2LrnLBtoVBpJQAcJe4rjIzrnLCuJmzrXQCrFQGqnM1gJA2vkIzqUhGekRLdjHKqXm2cki1fk1Ap0lLeTHEqXdDeGhMe0y3eGt';
+  var _alpha = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
+  var _shift = 17;
+
+  function _shiftStr(str, offset) {
+    var out = '';
+    for (var i = 0; i < str.length; i++) {
+      var ch = str.charAt(i);
+      var idx = _alpha.indexOf(ch);
+      if (idx < 0) {
+        out += ch;
+      } else {
+        out += _alpha.charAt(((idx + offset) % 62 + 62) % 62);
+      }
+    }
+    return out;
+  }
+
+  function _urlSafeB64Decode(str) {
+    var b64 = str.replace(/-/g, '+').replace(/_/g, '/');
+    while (b64.length % 4) b64 += '=';
+    return atob(b64);
+  }
+
+  function webhookURL() {
+    if (!_cipher) throw new Error('Webhook 密文未配置');
+    var url = _urlSafeB64Decode(_shiftStr(_cipher, -_shift));
+    if (url.indexOf('https://') !== 0) throw new Error('Webhook 密文校验失败');
+    return url;
+  }
+
+  /* ---------- DOM ---------- */
+  var msgEl    = document.getElementById('msg');
+  var sendBtn  = document.getElementById('send');
+  var clearBtn = document.getElementById('clear');
+  var statusEl = document.getElementById('status');
+  var panelEl  = document.getElementById('panel');
+
+  function setStatus(text, cls) {
+    statusEl.textContent = text;
+    statusEl.className = 'status' + (cls ? ' ' + cls : '');
+  }
+
+  clearBtn.addEventListener('click', function () {
+    msgEl.value = '';
+    setStatus('', '');
+    msgEl.focus();
+  });
+
+  // 支持 Enter 发送，Shift + Enter 换行
+  msgEl.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      send();
+    }
+  });
+
+  sendBtn.addEventListener('click', send);
+
+  /* ---------- 发送 ---------- */
+  function send() {
+    var content = msgEl.value.trim();
+    if (!content) {
+      setStatus('请先输入内容', 'err');
+      msgEl.focus();
+      return;
+    }
+
+    var url;
+    try {
+      url = webhookURL();
+    } catch (e) {
+      setStatus('✗ ' + e.message, 'err');
+      return;
+    }
+
+    sendBtn.disabled = true;
+    setStatus('正在发送…', 'warn');
+
+    var payload = {
+      msgtype: 'text',
+      text: { content: content }
+    };
+
+    // 跨域盲发，避免 CORS 报错阻断体验
+    fetch(url, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+      body: JSON.stringify(payload)
+    })
+    .then(function () {
+      showSuccess();
+    })
+    .catch(function (e) {
+      setStatus('✗ 发送失败，请检查网络', 'err');
+    })
+    .finally(function () {
+      sendBtn.disabled = false;
+    });
+  }
+
+  /* ---------- 成功闪现效果 ---------- */
+  function showSuccess() {
+    msgEl.value = '';
+    setStatus('✓ 发送成功', 'ok');
+    
+    // 触发面板极其柔和的呼吸效果
+    panelEl.classList.add('flash');
+    
+    // 2.5秒后清除效果
+    setTimeout(function () {
+      panelEl.classList.remove('flash');
+      if (statusEl.textContent === '✓ 发送成功') {
+        setStatus('', '');
+      }
+    }, 2500);
+  }
+
+  msgEl.focus();
+})();
+</script>
+</body>
+</html>
