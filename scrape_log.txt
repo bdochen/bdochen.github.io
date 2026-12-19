@@ -1,26 +1,26 @@
-=== IPTV Scrape Log - 2026-12-19 00:56:43 ===
+=== IPTV Scrape Log - 2026-12-19 09:42:49 ===
 Trigger event: schedule
 =========================================
 
-[2026-12-19 00:56:43] [INFO] Start probing host list for iptv.bin
-[2026-12-19 00:56:43] [INFO] Probing host: 8.137.162.154:5009 (using root path)
-[2026-12-19 00:56:45] [INFO] Host 8.137.162.154:5009 available (HTTP 200), selected for scraping
-[2026-12-19 00:56:45] [DEBUG] curl verbose output for 8.137.162.154:5009:
-[2026-12-19 00:56:45] [INFO] Fetching primary source from http://8.137.162.154:5009/
-[2026-12-19 00:56:46] [INFO] Primary source fetched successfully, size: 144K
-[2026-12-19 00:56:46] [INFO] Host scraping task finished
+[2026-12-19 09:42:49] [INFO] Start probing host list for iptv.bin
+[2026-12-19 09:42:49] [INFO] Probing host: 8.137.162.154:5009 (using root path)
+[2026-12-19 09:42:50] [INFO] Host 8.137.162.154:5009 available (HTTP 200), selected for scraping
+[2026-12-19 09:42:50] [DEBUG] curl verbose output for 8.137.162.154:5009:
+[2026-12-19 09:42:50] [INFO] Fetching primary source from http://8.137.162.154:5009/
+[2026-12-19 09:42:52] [INFO] Primary source fetched successfully, size: 148K
+[2026-12-19 09:42:52] [INFO] Host scraping task finished
 
-[2026-12-19 00:56:46] [INFO] Start fetch and convert secondary source to ipcenter.bin
-[2026-12-19 00:56:47] [INFO] raw.txt fetched successfully
-[2026-12-19 00:56:47] [INFO] ipcenter.bin generated, size: 36K
-[2026-12-19 00:56:47] [INFO] Secondary source convert task finished
+[2026-12-19 09:42:52] [INFO] Start fetch and convert secondary source to ipcenter.bin
+[2026-12-19 09:42:53] [INFO] raw.txt fetched successfully
+[2026-12-19 09:42:53] [INFO] ipcenter.bin generated, size: 40K
+[2026-12-19 09:42:53] [INFO] Secondary source convert task finished
 
-[2026-12-19 00:56:47] [INFO] Start merging files
-[2026-12-19 00:56:47] [INFO] iptv.bin size before merge: 144K
-[2026-12-19 00:56:47] [INFO] Using ipcenter.bin as base (group information first)
-[2026-12-19 00:56:47] [INFO] Primary source appended (header removed)
-[2026-12-19 00:56:47] [INFO] iptv.bin size after merge: 180K
-[2026-12-19 00:56:47] [INFO] Merge summary: merged (ipcenter first)
-[2026-12-19 00:56:47] [INFO] Merge task finished
+[2026-12-19 09:42:53] [INFO] Start merging files
+[2026-12-19 09:42:53] [INFO] iptv.bin size before merge: 148K
+[2026-12-19 09:42:53] [INFO] Using ipcenter.bin as base (group information first)
+[2026-12-19 09:42:53] [INFO] Primary source appended (header removed)
+[2026-12-19 09:42:53] [INFO] iptv.bin size after merge: 188K
+[2026-12-19 09:42:53] [INFO] Merge summary: merged (ipcenter first)
+[2026-12-19 09:42:53] [INFO] Merge task finished
 
-[2026-12-19 00:56:47] [INFO] Start commit and push
+[2026-12-19 09:42:53] [INFO] Start commit and push
