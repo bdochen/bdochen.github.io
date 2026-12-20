@@ -1396,8 +1396,6 @@ http://8.137.162.154:5009/relay/bili-21622811.m3u8
 http://8.137.162.154:5009/relay/bili-22908869.m3u8
 #EXTINF:-1 tvg-id="[高清] 哔哩哔哩王者荣耀赛事 · 30日14点直播 KPL常规赛第一周" tvg-name="[高清] 哔哩哔哩王者荣耀赛事 · 30日14点直播 KPL常规赛第一周" tvg-logo="http://8.137.162.154:5009/logo-cache/2b962261bcb168e5da51.jpg?v=1797610204819&from=source" catchup="none" group-title="B站",[高清] 哔哩哔哩王者荣耀赛事 · 30日14点直播 KPL常规赛第一周
 http://8.137.162.154:5009/relay/bili-21144080.m3u8
-#EXTINF:-1 tvg-id="[超清] QQ飞车手游官方赛事 · 公开赛S9淘汰赛Day4，呈臻大战马总！" tvg-name="[超清] QQ飞车手游官方赛事 · 公开赛S9淘汰赛Day4，呈臻大战马总！" tvg-logo="http://8.137.162.154:5009/logo-cache/411abc74ff63f7bbff75.jpg?v=1797408975875&from=source" catchup="none" group-title="B站",[超清] QQ飞车手游官方赛事 · 公开赛S9淘汰赛Day4，呈臻大战马总！
-http://8.137.162.154:5009/relay/bili-21743919.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="http://8.137.162.154:5009/logo-cache/4076c690ba5b399dbb1d.png?v=1797610204819&from=source" catchup="none" group-title="安徽",安徽卫视
 http://8.137.162.154:5009/proxy/anhui-ahwssx.m3u8
 #EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://8.137.162.154:5009/logo-cache/de6f77136172f07be05f.png?v=1797610204819&from=source" catchup="none" group-title="安徽",安徽经济生活
@@ -1522,6 +1520,8 @@ http://8.137.162.154:5009/proxy/dalian-7.m3u8
 http://8.137.162.154:5009/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="http://8.137.162.154:5009/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1797610204819&from=source" catchup="none" group-title="辽宁",大连文体
 http://8.137.162.154:5009/proxy/dalian-9.m3u8
+#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="http://8.137.162.154:5009/logo-cache/3e9f8210a1ab404b8e28.jpg?v=1797120975715&from=source" catchup="none" group-title="辽宁",辽宁都市
+http://8.137.162.154:5009/proxy/liaoning-10d3de0d03c62e85a1a281bbde8b6952.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://8.137.162.154:5009/logo-cache/a0e4c07403eccc043c01.jpg?v=1797610204819&from=source" catchup="none" group-title="辽宁",辽宁影视剧
 http://8.137.162.154:5009/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://8.137.162.154:5009/logo-cache/d20982fa32498971bf7f.jpg?v=1797610204819&from=source" catchup="none" group-title="辽宁",家庭理财
@@ -1570,6 +1570,10 @@ http://8.137.162.154:5009/relay/gdtv-94.m3u8
 http://8.137.162.154:5009/relay/gdtv-99.m3u8
 #EXTINF:-1 tvg-id="GRTN生活" tvg-name="GRTN生活" tvg-logo="http://8.137.162.154:5009/logo-cache/f86f4f256d872f9ac63c.png?v=1797610204819&from=source" catchup="none" group-title="广东",GRTN生活
 http://8.137.162.154:5009/relay/gdtv-102.m3u8
+#EXTINF:-1 tvg-id="广东体育 · 【爱汕跑 更美好】2026汕头马拉松" tvg-name="广东体育 · 【爱汕跑 更美好】2026汕头马拉松" tvg-logo="" catchup="none" group-title="广东",广东体育 · 【爱汕跑 更美好】2026汕头马拉松
+http://8.137.162.154:5009/relay/gdsport-event-121463.m3u8
+#EXTINF:-1 tvg-id="广东体育 · 2026年广州马拉松赛" tvg-name="广东体育 · 2026年广州马拉松赛" tvg-logo="" catchup="none" group-title="广东",广东体育 · 2026年广州马拉松赛
+http://8.137.162.154:5009/relay/gdsport-event-121503.m3u8
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="http://8.137.162.154:5009/logo-cache/ef7e8b64838397475411.jpg?v=1797610204819&from=source" catchup="none" group-title="广东",广州综合
 http://8.137.162.154:5009/gztv-3001
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="http://8.137.162.154:5009/logo-cache/f10617a14c013d815e05.jpg?v=1797610204819&from=source" catchup="none" group-title="广东",广州新闻
@@ -2168,11 +2172,11 @@ rtmp://f13h.mine.nu/sat/tv771
 rtmp://f13h.mine.nu/sat/tv701
 #EXTINF:-1 tvg-id="【预告】20日19点 传奇杯S4选人大会" tvg-name="【预告】20日19点 传奇杯S4选人大会" tvg-logo="http://8.137.162.154:5009/logo-cache/de87141c8918bc674a4b.jpg?v=1797696606227&from=source" catchup="none" group-title="虎牙",【预告】20日19点 传奇杯S4选人大会
 http://8.137.162.154:5009/relay/huya-660000.m3u8
-#EXTINF:-1 tvg-id="铁齿铜ya纪晓岚 经典铁三角组合" tvg-name="铁齿铜ya纪晓岚 经典铁三角组合" tvg-logo="https://live-cover.msstatic.com/huyalive/1394565204-1394565204-5989611943319568384-2789253864-10057-A-0-1/20261220030909.jpg" catchup="none" group-title="虎牙",铁齿铜ya纪晓岚 经典铁三角组合
-http://8.137.162.154:5009/relay/huya-11342396.m3u8
-#EXTINF:-1 tvg-id="【周星星】星爷经典不间断" tvg-name="【周星星】星爷经典不间断" tvg-logo="https://live-cover.msstatic.com/huyalive/1394575534-1394575534-5989656310331736064-2789274524-10057-A-0-1/20261220030925.jpg" catchup="none" group-title="虎牙",【周星星】星爷经典不间断
+#EXTINF:-1 tvg-id="【周星星】星爷经典不间断" tvg-name="【周星星】星爷经典不间断" tvg-logo="https://live-cover.msstatic.com/huyalive/1394575534-1394575534-5989656310331736064-2789274524-10057-A-0-1/20261220074925.jpg" catchup="none" group-title="虎牙",【周星星】星爷经典不间断
 http://8.137.162.154:5009/relay/huya-11342412.m3u8
-#EXTINF:-1 tvg-id="新水浒传·在下正是西公子！" tvg-name="新水浒传·在下正是西公子！" tvg-logo="https://live-cover.msstatic.com/huyalive/1394565188-1394565188-5989611874600091648-2789253832-10057-A-0-1/20261220030915.jpg" catchup="none" group-title="虎牙",新水浒传·在下正是西公子！
+#EXTINF:-1 tvg-id="铁齿铜ya纪晓岚 经典铁三角组合" tvg-name="铁齿铜ya纪晓岚 经典铁三角组合" tvg-logo="https://live-cover.msstatic.com/huyalive/1394565204-1394565204-5989611943319568384-2789253864-10057-A-0-1/20261220074910.jpg" catchup="none" group-title="虎牙",铁齿铜ya纪晓岚 经典铁三角组合
+http://8.137.162.154:5009/relay/huya-11342396.m3u8
+#EXTINF:-1 tvg-id="新水浒传·在下正是西公子！" tvg-name="新水浒传·在下正是西公子！" tvg-logo="https://live-cover.msstatic.com/huyalive/1394565188-1394565188-5989611874600091648-2789253832-10057-A-0-1/20261220074845.jpg" catchup="none" group-title="虎牙",新水浒传·在下正是西公子！
 http://8.137.162.154:5009/relay/huya-11342384.m3u8
 #EXTINF:-1 tvg-id="Astro AOD" tvg-name="Astro AOD" tvg-logo="http://8.137.162.154:5009/logo-cache/5659b062f9e84438de09.png?v=1797178207105&from=source" catchup="none" group-title="马来西亚",Astro AOD
 https://cdn3.indevs.in/stream/live/aod/
