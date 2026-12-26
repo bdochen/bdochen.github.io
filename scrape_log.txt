@@ -1,32 +1,32 @@
-=== IPTV Scrape Log - 2026-12-26 01:53:46 ===
+=== IPTV Scrape Log - 2026-12-26 10:41:12 ===
 Trigger event: schedule
 =========================================
 
-[2026-12-26 01:53:46] [INFO] Start probing host list for iptv.bin
-[2026-12-26 01:53:46] [INFO] Probing host: 8.137.162.154:5009 (using root path)
-[2026-12-26 01:53:47] [WARN] Host 8.137.162.154:5009 invalid response (HTTP 000), try next
-[2026-12-26 01:53:47] [DEBUG] curl verbose output for 8.137.162.154:5009:
-[2026-12-26 01:53:47] [INFO] Probing host: 106.118.123.244:1234 (using root path)
-[2026-12-26 01:53:52] [WARN] Host 106.118.123.244:1234 invalid response (HTTP 000), try next
-[2026-12-26 01:53:52] [DEBUG] curl verbose output for 106.118.123.244:1234:
-[2026-12-26 01:53:52] [INFO] Probing host: 106.14.71.211:1234 (using root path)
-[2026-12-26 01:53:53] [INFO] Host 106.14.71.211:1234 available (HTTP 200), selected for scraping
-[2026-12-26 01:53:53] [DEBUG] curl verbose output for 106.14.71.211:1234:
-[2026-12-26 01:53:53] [INFO] Fetching primary source from http://106.14.71.211:1234/
-[2026-12-26 01:53:54] [INFO] Primary source fetched successfully, size: 132K
-[2026-12-26 01:53:54] [INFO] Host scraping task finished
+[2026-12-26 10:41:12] [INFO] Start probing host list for iptv.bin
+[2026-12-26 10:41:12] [INFO] Probing host: 8.137.162.154:5009 (using root path)
+[2026-12-26 10:41:12] [WARN] Host 8.137.162.154:5009 invalid response (HTTP 000), try next
+[2026-12-26 10:41:12] [DEBUG] curl verbose output for 8.137.162.154:5009:
+[2026-12-26 10:41:12] [INFO] Probing host: 106.118.123.244:1234 (using root path)
+[2026-12-26 10:41:17] [WARN] Host 106.118.123.244:1234 invalid response (HTTP 000), try next
+[2026-12-26 10:41:17] [DEBUG] curl verbose output for 106.118.123.244:1234:
+[2026-12-26 10:41:17] [INFO] Probing host: 106.14.71.211:1234 (using root path)
+[2026-12-26 10:41:18] [INFO] Host 106.14.71.211:1234 available (HTTP 200), selected for scraping
+[2026-12-26 10:41:18] [DEBUG] curl verbose output for 106.14.71.211:1234:
+[2026-12-26 10:41:18] [INFO] Fetching primary source from http://106.14.71.211:1234/
+[2026-12-26 10:41:19] [INFO] Primary source fetched successfully, size: 136K
+[2026-12-26 10:41:19] [INFO] Host scraping task finished
 
-[2026-12-26 01:53:54] [INFO] Start fetch and convert secondary source to ipcenter.bin
-[2026-12-26 01:53:55] [INFO] raw.txt fetched successfully
-[2026-12-26 01:53:55] [INFO] ipcenter.bin generated, size: 48K
-[2026-12-26 01:53:55] [INFO] Secondary source convert task finished
+[2026-12-26 10:41:19] [INFO] Start fetch and convert secondary source to ipcenter.bin
+[2026-12-26 10:41:20] [INFO] raw.txt fetched successfully
+[2026-12-26 10:41:20] [INFO] ipcenter.bin generated, size: 52K
+[2026-12-26 10:41:20] [INFO] Secondary source convert task finished
 
-[2026-12-26 01:53:55] [INFO] Start merging files
-[2026-12-26 01:53:55] [INFO] iptv.bin size before merge: 132K
-[2026-12-26 01:53:55] [INFO] Using ipcenter.bin as base (group information first)
-[2026-12-26 01:53:55] [INFO] Primary source appended (header removed)
-[2026-12-26 01:53:55] [INFO] iptv.bin size after merge: 176K
-[2026-12-26 01:53:55] [INFO] Merge summary: merged (ipcenter first)
-[2026-12-26 01:53:55] [INFO] Merge task finished
+[2026-12-26 10:41:20] [INFO] Start merging files
+[2026-12-26 10:41:20] [INFO] iptv.bin size before merge: 136K
+[2026-12-26 10:41:20] [INFO] Using ipcenter.bin as base (group information first)
+[2026-12-26 10:41:20] [INFO] Primary source appended (header removed)
+[2026-12-26 10:41:20] [INFO] iptv.bin size after merge: 184K
+[2026-12-26 10:41:20] [INFO] Merge summary: merged (ipcenter first)
+[2026-12-26 10:41:20] [INFO] Merge task finished
 
-[2026-12-26 01:53:55] [INFO] Start commit and push
+[2026-12-26 10:41:20] [INFO] Start commit and push
